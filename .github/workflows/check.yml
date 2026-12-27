@@ -1,0 +1,57 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  scanner:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+  action:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with:
+          wasm: wasm/ledger_clock.wasm
+      - id: lock
+        continue-on-error: true
+        uses: ./
+        with:
+          wasm: wasm/example_locks.wasm
+      - name: The example lock has to stop the build
+        run: test "${{ steps.lock.outcome }}" = failure
+  contracts:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: contracts
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.101.0 --profile minimal --component clippy
+      - run: cargo +1.101.0 test --workspace --locked
+      - run: cargo +1.101.0 clippy --workspace --all-targets --locked -- -D warnings
+  older-sdk:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        sdk: ["22.0.11", "25.3.2"]
+    defaults:
+      run:
+        working-directory: contracts
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.101.0 --profile minimal
+      - name: Test ledger-time alone on soroban-sdk ${{ matrix.sdk }}
+        run: |
+          sed -i 's/^members = .*/members = ["ledger-time"]/' Cargo.toml
+          cargo +1.101.0 update -p soroban-sdk --precise ${{ matrix.sdk }}
+          cargo +1.101.0 update -p ed25519-dalek --precise 2.2.0
+          cargo +1.101.0 test

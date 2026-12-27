@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shortday: 30 days becomes 15 when Stellar gets faster</title>
+    <meta name="description" content="Paste a Stellar contract ID and see which of its time rules get shorter when ledgers get faster. No wallet needed." />
+    <meta property="og:title" content="Shortday" />
+    <meta property="og:description" content="Finds the time rules in a Stellar contract that get shorter when ledgers get faster." />
+    <meta property="og:image" content="https://cyberhooman.github.io/shortday/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="modulepreload" href="main.js" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <noscript>This page needs JavaScript. The scanner also runs in a terminal: npx github:cyberhooman/shortday scan C...</noscript>
+    <main>
+      <section class="stage" id="stage">
+        <header>
+          <a class="brand" href="./">shortday</a>
+          <p class="what-it-is">Shows which time limits in a Stellar contract shrink when the network gets faster.</p>
+          <nav>
+            <span id="speed"></span>
+            <a href="#mainnet">Contracts</a>
+            <a href="#fix">The fix</a>
+            <a href="https://github.com/cyberhooman/shortday">GitHub</a>
+          </nav>
+        </header>
+
+        <h1><span class="line"><span id="line1"></span></span> <span class="line"><span id="line2"></span></span></h1>
+        <p class="where" id="where"></p>
+
+        <canvas id="tapes" aria-hidden="true"></canvas>
+        <div class="bench" id="bench" aria-hidden="true">
+          <div id="rows"></div>
+          <div class="ruler" id="ruler"></div>
+        </div>
+
+        <div class="desk">
+          <form id="form">
+            <div class="field">
+              <input id="id" name="id" autocomplete="off" spellcheck="false" placeholder="Paste a contract ID, C..." aria-label="Contract ID" />
+              <button type="submit" id="scan">Scan</button>
+            </div>
+            <div class="under">
+              <div class="samples" id="samples"></div>
+              <label><input type="checkbox" id="testnet" /> testnet</label>
+            </div>
+            <p id="message" role="status"></p>
+          </form>
+          <div>
+            <div class="speeds" id="speeds" role="radiogroup" aria-label="Seconds per ledger"></div>
+            <p id="note"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="results" id="results" aria-labelledby="found">
+        <h2 id="found"></h2>
+        <p class="meta" id="meta"></p>
+        <div id="rules"></div>
+      </section>
+
+      <section class="september">
+        <div class="days" id="days"></div>
+        <div class="two">
+          <p>
+            518,400 ledgers is what people write when they mean 30 days. In September Protocol 28 made ledgers faster. I
+            measured a million of them before and after that day.
+          </p>
+          <p>
+            The rules got shorter, and they landed on the number most authors had in mind. So nothing is broken today. The
+            next step goes past it.
+          </p>
+        </div>
+      </section>
+
+      <section class="mainnet" id="mainnet">
+        <h2 id="clocks"></h2>
+        <div class="two">
+          <p id="sampled"></p>
+          <p id="held"></p>
+        </div>
+        <table>
+          <thead><tr><th>Contract</th><th>Longest rule</th><th>Until 16 Sept</th><th>Today</th><th>At 2.5 s</th></tr></thead>
+          <tbody id="table"></tbody>
+        </table>
+      </section>
+
+      <section class="exam">
+        <div>
+          <h2 id="score1"></h2>
+          <p id="exam1"></p>
+        </div>
+        <div>
+          <h2 id="score2"></h2>
+          <p id="exam2"></p>
+        </div>
+      </section>
+
+      <section class="fix" id="fix">
+        <h2>Store a time, not a count</h2>
+        <div class="two">
+          <div>
+            <p>
+              For locks, limits and votes, store a real time and compare it with the clock. For storage the network only
+              takes a number of ledgers, so measure the speed first.
+              <a href="https://github.com/cyberhooman/shortday/blob/main/contracts/ledger-time/src/lib.rs">ledger-time</a>
+              is a small Rust crate that does both.
+            </p>
+            <p>
+              <a href="https://github.com/cyberhooman/shortday/blob/main/contracts/ledger-clock/src/lib.rs">ledger-clock</a>
+              is a shared contract that measures the speed for you. Anyone can tick it and nobody owns it. Both numbers
+              come from the network, so nobody can lie to it.
+            </p>
+            <h3>On testnet</h3>
+            <ul id="testnet-links"></ul>
+          </div>
+          <pre><code><del>const DAY: u32 = 17_280;
+let end = env.ledger().sequence() + 30 * DAY;
+if env.ledger().sequence() >= end { open() }</del>
+
+<ins>use ledger_time::{Deadline, DAY};  // seconds
+let end = Deadline::after(&amp;env, 30 * DAY);
+if end.has_passed(&amp;env) { open() }</ins></code></pre>
+        </div>
+        <div class="use">
+          <div>
+            <h3>Check your own build</h3>
+            <pre><code>npx github:cyberhooman/shortday \
+  scan my_contract.wasm --fail-on clock</code></pre>
+          </div>
+          <div>
+            <h3>In GitHub Actions</h3>
+            <pre><code>- uses: cyberhooman/shortday@main
+  with:
+    wasm: path/to/my_contract.wasm</code></pre>
+          </div>
+          <div>
+            <h3>Run this page and the exam</h3>
+            <pre><code>git clone \
+  https://github.com/cyberhooman/shortday
+cd shortday && npm install && npm start
+npm run exam</code></pre>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Shortday only reads public data. It can miss rules it cannot follow, so an empty result is not a proof.
+        ledger-time and ledger-clock have not been audited.
+      </p>
+      <p>
+        <a href="https://github.com/cyberhooman/shortday">Code on GitHub</a>
+        <a href="https://github.com/stellar/stellar-protocol/blob/master/core/cap-0070.md">CAP-70</a>
+        <a href="licenses.txt">Licences</a>
+      </p>
+    </footer>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

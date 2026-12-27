@@ -1,0 +1,26 @@
+{
+  "savedOn": "2026-12-25",
+  "list": [
+    {
+      "name": "Blend v2 lending pool",
+      "id": "CAJJZSGMMM3PD7N33TAPHGBUGTB43OC73HVIK2L2G6BNGGGYOSSYBXBD",
+      "network": "mainnet",
+      "saved": true,
+      "old": true
+    },
+    {
+      "name": "Subscription payments",
+      "id": "CCM5AWFXC3CBQQHLMVHSBSJRWIWSOZ5XZE2CTHFQGUKLCGQ3VLOUUTEC",
+      "network": "mainnet",
+      "saved": false,
+      "old": false
+    },
+    {
+      "name": "Our example lock",
+      "id": "CAY55S3TI3RUYY6FUBL53PLP5U3WUFFI4DXM56M246I6CU3GN7T72E2P",
+      "network": "testnet",
+      "saved": true,
+      "old": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "shortday",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds the time rules in a Soroban contract that break when Stellar ledgers get faster.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "shortday": "bin/shortday.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "scripts": {
+    "prepare": "node scripts/build-cli.ts",
+    "start": "node scripts/serve.ts",
+    "scan": "node src/cli.ts scan",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test",
+    "census": "node scripts/census.ts",
+    "exam": "node scripts/exam.ts",
+    "testnet": "node scripts/testnet.ts",
+    "build": "node scripts/build.ts",
+    "samples": "node scripts/samples.ts",
+    "history": "node scripts/history.ts",
+    "source-check": "node scripts/source-check.ts"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0",
+    "esbuild": "^0.28.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "axios": "^1.23.0"
+  }
+}

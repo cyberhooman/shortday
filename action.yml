@@ -1,0 +1,22 @@
+name: Shortday
+description: Stops the build when a Stellar contract counts time in ledgers.
+inputs:
+  wasm:
+    description: Path to the compiled contract
+    required: true
+  fail-on:
+    description: clock, temporary or storage. Each one includes the ones before it.
+    default: clock
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24
+    - run: npm ci --omit=dev --ignore-scripts --prefix "$GITHUB_ACTION_PATH"
+      shell: bash
+    - run: node "$GITHUB_ACTION_PATH/src/cli.ts" scan "$WASM" --fail-on "$FAIL_ON"
+      shell: bash
+      env:
+        WASM: ${{ inputs.wasm }}
+        FAIL_ON: ${{ inputs.fail-on }}

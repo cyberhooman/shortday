@@ -1,0 +1,2525 @@
+{
+ "takenAt": "2026-12-25T03:41:14.731Z",
+ "ledgers": [
+  66054937,
+  66175696
+ ],
+ "measuredMs": 5000.760588298514,
+ "windows": 240,
+ "ledgersRead": 3285,
+ "contracts": 455,
+ "binaries": 161,
+ "unreadable": 0,
+ "withFixedStorage": 133,
+ "withTemporary": 19,
+ "withClock": 9,
+ "beforeSpeedUp": 55,
+ "rows": [
+  {
+   "hash": "acf7a128074d4d9c34b4ac4e8ab46cc1148eb353eb3908ad0faf922851728086",
+   "example": "CBH2ITLUBJ7H5A4ZZOWCUJ6LSXSDVN3LAMKVJ3JWIQ6TT5YCYVNA2LDH",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": true,
+   "clock": [
+    {
+     "ledgers": 172800,
+     "what": "sets a deadline or a limit this far from now",
+     "functions": [
+      "propose_admin"
+     ]
+    },
+    {
+     "ledgers": 500,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "del_auction"
+     ]
+    },
+    {
+     "ledgers": 400,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "submit",
+      "submit_with_allowance"
+     ]
+    },
+    {
+     "ledgers": 200,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "submit",
+      "submit_with_allowance"
+     ]
+    }
+   ],
+   "temporary": [
+    {
+     "ledgers": 2073600,
+     "functions": [
+      "queue_set_reserve"
+     ]
+    },
+    {
+     "ledgers": 794880,
+     "functions": [
+      "new_auction",
+      "submit",
+      "submit_with_allowance"
+     ]
+    },
+    {
+     "ledgers": 172800,
+     "functions": [
+      "propose_admin"
+     ]
+    }
+   ],
+   "storage": [
+    2073600,
+    794880,
+    535680
+   ],
+   "check": 2
+  },
+  {
+   "hash": "54a9fb1e87c3cca99adc13d525dffa1367d19bc5d1a62a966a9195afb0df83a2",
+   "example": "CCM5AWFXC3CBQQHLMVHSBSJRWIWSOZ5XZE2CTHFQGUKLCGQ3VLOUUTEC",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": true,
+   "clock": [
+    {
+     "ledgers": 120960,
+     "what": "sets a deadline or a limit this far from now",
+     "functions": [
+      "propose_upgrade"
+     ]
+    },
+    {
+     "ledgers": 51840,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "upgrade"
+     ]
+    },
+    {
+     "ledgers": 18720,
+     "what": "sets a deadline or a limit this far from now",
+     "functions": [
+      "deposit",
+      "request_exit",
+      "set_cap"
+     ]
+    },
+    {
+     "ledgers": 17280,
+     "what": "sets a deadline or a limit this far from now",
+     "functions": [
+      "charge",
+      "charge_batch",
+      "charge_recurring_batch"
+     ]
+    }
+   ],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "a41fc53d6753b6c04eb15b021c55052366a4c8e0e21bc72700f461264ec1350e",
+   "example": "CAJJZSGMMM3PD7N33TAPHGBUGTB43OC73HVIK2L2G6BNGGGYOSSYBXBD",
+   "name": "blend-capital/blend-contracts-v2",
+   "beforeSpeedUp": true,
+   "contracts": 2,
+   "partial": true,
+   "clock": [
+    {
+     "ledgers": 500,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "del_auction"
+     ]
+    },
+    {
+     "ledgers": 400,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "submit",
+      "submit_with_allowance",
+      "flash_loan"
+     ]
+    },
+    {
+     "ledgers": 200,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "submit",
+      "submit_with_allowance",
+      "flash_loan"
+     ]
+    }
+   ],
+   "temporary": [
+    {
+     "ledgers": 2073600,
+     "functions": [
+      "queue_set_reserve"
+     ]
+    },
+    {
+     "ledgers": 794880,
+     "functions": [
+      "submit",
+      "submit_with_allowance",
+      "flash_loan",
+      "new_auction"
+     ]
+    },
+    {
+     "ledgers": 172800,
+     "functions": [
+      "propose_admin"
+     ]
+    }
+   ],
+   "storage": [
+    2073600,
+    794880,
+    535680
+   ],
+   "check": 1
+  },
+  {
+   "hash": "0e4f8f45b94e6b0d017a496ac5620ad0e3f866533cf45acd2b070bedda1e7356",
+   "example": "CACSQWCMKG45TUHCQ3LXHOB7YEEJH4W376ZHQPXH2IZ3TE4NJHFZMCY7",
+   "name": "BLNT-Protocol/blnt-contracts-v3",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": true,
+   "clock": [
+    {
+     "ledgers": 500,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "del_auction"
+     ]
+    },
+    {
+     "ledgers": 400,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "flash_loan",
+      "submit",
+      "submit_with_allowance"
+     ]
+    },
+    {
+     "ledgers": 200,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "flash_loan",
+      "submit",
+      "submit_with_allowance"
+     ]
+    }
+   ],
+   "temporary": [
+    {
+     "ledgers": 2073600,
+     "functions": [
+      "queue_set_reserve"
+     ]
+    },
+    {
+     "ledgers": 794880,
+     "functions": [
+      "flash_loan",
+      "new_auction",
+      "new_forced_exit_auction",
+      "submit",
+      "submit_with_allowance"
+     ]
+    },
+    {
+     "ledgers": 172800,
+     "functions": [
+      "propose_admin"
+     ]
+    }
+   ],
+   "storage": [
+    3110400,
+    2073600,
+    794880,
+    535680
+   ],
+   "check": 1
+  },
+  {
+   "hash": "003710b383f9da7d650a7f719a7be479110266427817ebbed61d924505fcd7c7",
+   "example": "CA3PZRINSFG2DUPLGG3XXOSUWEVWUQXEHRWCRNZJZTSS5KG6FGEHUMBZ",
+   "beforeSpeedUp": true,
+   "contracts": 9,
+   "partial": false,
+   "clock": [
+    {
+     "ledgers": 180,
+     "what": "checks a waiting time of this many ledgers",
+     "functions": [
+      "initialize",
+      "swap",
+      "swap_prefunded",
+      "burn",
+      "poke_oracle",
+      "poke_oracle_with_hints",
+      "mint"
+     ]
+    },
+    {
+     "ledgers": 12,
+     "what": "sets a deadline or a limit this far from now",
+     "functions": [
+      "initialize",
+      "swap",
+      "swap_prefunded",
+      "burn",
+      "poke_oracle",
+      "poke_oracle_with_hints",
+      "mint"
+     ]
+    }
+   ],
+   "temporary": [],
+   "storage": [
+    2073600
+   ],
+   "check": 3
+  },
+  {
+   "hash": "",
+   "example": "",
+   "heldBack": true,
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": false,
+   "clock": [
+    {
+     "ledgers": 0,
+     "what": "",
+     "functions": []
+    }
+   ],
+   "temporary": [
+    {
+     "ledgers": 0,
+     "functions": []
+    }
+   ],
+   "storage": [
+    0
+   ],
+   "check": 1
+  },
+  {
+   "hash": "07097f83dae3b746db7dba3263d9cc334efb88a9a7d5450fb96ca19f33d284b0",
+   "example": "CAJKZSQFUORVPBEPDMSM7NJV6DZOB3JD7K7YE2DDUKHNYLFFO4IL4NLN",
+   "name": "Rain Card Collateral Contract",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": false,
+   "clock": [
+    {
+     "ledgers": 30,
+     "what": "sets a deadline or a limit this far from now",
+     "functions": [
+      "transfer_team"
+     ]
+    }
+   ],
+   "temporary": [],
+   "storage": [],
+   "check": 1
+  },
+  {
+   "hash": "",
+   "example": "",
+   "heldBack": true,
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [
+    {
+     "ledgers": 0,
+     "what": "",
+     "functions": []
+    }
+   ],
+   "temporary": [],
+   "storage": [
+    0
+   ],
+   "check": 2
+  },
+  {
+   "hash": "e752e3589144c340136c0fa6a1ab344dd794ad547d3fe0bebcce7c1f995b59fc",
+   "example": "CA4NM6UN2522JIUKH3DZQGSJ6Y3JBYDX7XGV5AQ2HBPPPKJFVZT4WFOY",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [
+    {
+     "ledgers": 17280,
+     "what": "sets a deadline or a limit this far from now",
+     "functions": [
+      "propose_upgrade"
+     ]
+    }
+   ],
+   "temporary": [],
+   "storage": [
+    3110400,
+    1555200
+   ],
+   "check": 1
+  },
+  {
+   "hash": "ba2e2579b70bb3bf1df0ce47908b4c490bb17a926d3836fd5fc033e598b556b5",
+   "example": "CA2JB3HAM7PWI2WCOW22ZEDKKIGJEWUDIZBGICITRDN2TAJ2QLWVTLXR",
+   "beforeSpeedUp": false,
+   "contracts": 81,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "18051456816b66f12e773a56f77c5794fac1b1fb7ab6e22d4fad5a412770f73e",
+   "example": "CAEYKKSVC4X2I5VFDX2Y4J7POLCV4CXVVQ6WJDG2CN5HJ5446ODJ2WSP",
+   "beforeSpeedUp": true,
+   "contracts": 38,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "ea1bcc8e68fded8838af05c9cac5de109f2cce30a318b706521855ca3bf3b17a",
+   "example": "CA4HTZNY2RBZWEQE5GBMNREZMFRPAZSVJ6OGPC7T3VM7NHRJYFAVID2S",
+   "beforeSpeedUp": false,
+   "contracts": 34,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "616d95d8dd8ffde2d9697c930fac25dee9a06aff52dfad1c9411c682c41693ea",
+   "example": "CA7JPXK5XK4DMGPTDUP4MA6YWYGRX7SWR6AJ2RLMDKUB6Q5RBNFJFSJP",
+   "beforeSpeedUp": false,
+   "contracts": 21,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "7494c2bb5e9f6dd3f831b078400746b86f748a65cf14f593b1adb3572e2feea5",
+   "example": "CAAV3E3N7XQPNYACKB5F5JIQYVZQD3CKX2IZGN4MQLPSY4INZHYY5SHR",
+   "beforeSpeedUp": false,
+   "contracts": 18,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "ae3409a4090bc087b86b4e9b444d2b8017ccd97b90b069d44d005ab9f8e1468b",
+   "example": "CANBU7T77SCJOOAU6VQAOGR7DN36JBQFUN56XS2WA2VPJYUSRUBIPYDS",
+   "beforeSpeedUp": true,
+   "contracts": 12,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "3ced505af258d64e6bbb3700e6830a9f0886687c90d3748c0423bee752152cf1",
+   "example": "CAT7IY67VCP7SXY7U7CRQYZFPMF7UPO4USCOKF4Z6ZAVIKJYSCAXVKLX",
+   "beforeSpeedUp": false,
+   "contracts": 12,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "5adc5d52c9697e2244f81dc8693aec6d34da4f40a0bc9ec68c91143af97c4772",
+   "example": "CA7WZ26EVBD2QHZU3VQCNXQKI23YM3QEMEEFZN5HR6UY4LCRIUB7MC7M",
+   "beforeSpeedUp": false,
+   "contracts": 12,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "49f8f44b212e9d975a4a35f0da0dad864f1b93394cee17316b6844fbb570a8d8",
+   "example": "CA7TELVQ6D4AQWRAWTD6HUIJUHVHJP2JQBMG2QKZW2XKO4DM6GDTLIUG",
+   "beforeSpeedUp": false,
+   "contracts": 9,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "84a88013828d4c4f4e4f5d0fa2f686050d69889384a044eab3ec4b1169f810ea",
+   "example": "CAYUK5JFWEO4CYEN7WKURNLBOUBZ2CR2F26ICKWXPKKGUWJDOLW3T4FW",
+   "name": "Rain Card Coordinator Contract",
+   "beforeSpeedUp": false,
+   "contracts": 7,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "a2de978e29c8d18f5133254a2fcb54e83000ac94772e6be667ed09facd1651ac",
+   "example": "CA55AP2YJ2Z65TGE5IZG6GT4RXMT5KFUHCBDL35OX4WKJQW7DNHPCCCU",
+   "beforeSpeedUp": false,
+   "contracts": 6,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "f71b356c480087d2d8cc82eb6750da135844445bcc4df17c9bcdcdba4b1fa1b4",
+   "example": "CAWI3ASWBESV3743EAUNONMHVXMSWD7JUKAV7KPAXTPKLBYKVHS3G7RE",
+   "beforeSpeedUp": false,
+   "contracts": 5,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "91f2e5903d7318c831cbde0f42d82e83a5f477bccfafece9c3b3310fa695f421",
+   "example": "CAEZVGE4HOFFP6B7AA4OGTT4WJG45QAIXVXSVEI3PMWEAXWBUYBRV7DD",
+   "beforeSpeedUp": true,
+   "contracts": 5,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "fe3ef10d198a88ae997062c71592eea6c68156b54c518bed097dfd4d1b011dae",
+   "example": "CBCV452DI27AGSLIPX2I4HIN54NEOP52Q4LVMWL6IPZSZVO4OMBLM77Q",
+   "beforeSpeedUp": true,
+   "contracts": 5,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "10680d5d880757ca9705bd63f1b08bde9c2ef479f1ba2ccf27afdcf802ec31b6",
+   "example": "CAYLM3UFSPQ6FILUSXOKGFDIHF4VO2LJU52E5A6PT2DRYK62LLQFFGIJ",
+   "beforeSpeedUp": false,
+   "contracts": 4,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "167ab414a226427de34c19947ef9c5cf38c6c0ed91ecf9392f7cef3278ff506c",
+   "example": "CBCZGGNOEUZG4CAAE7TGTQQHETZMKUT4OIPFHHPKEUX46U4KXBBZ3GLH",
+   "beforeSpeedUp": true,
+   "contracts": 4,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400,
+    120960
+   ],
+   "check": 0
+  },
+  {
+   "hash": "25fc306065cbb9b05461db78ec259802cb916053ba5b3ab911b0a72dd1a81439",
+   "example": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+   "name": "reflector-network/reflector-contract",
+   "beforeSpeedUp": false,
+   "contracts": 3,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "83bf0a7fbe1502271f2e14d2a5a46c9cde1aa213be97616bd7c6b102b342692f",
+   "example": "CAGYRRKPFSWKM6SJOE4QAAVYMOSHMDS5WOQ4T5A2E6XNCU7LZZKUNQKP",
+   "beforeSpeedUp": false,
+   "contracts": 3,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 120960,
+     "functions": [
+      "burn_batch",
+      "mint_batch",
+      "redeem",
+      "safe_transfer"
+     ]
+    }
+   ],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "f48f10d9c7d35fc7783b5e27578bf0e764e3a30ff26a3bd7d8e57758c17a9ea8",
+   "example": "CARUUX2FZNPH6DGJOEUFSIUQWYHNL5AVDV7PMVSHWL7OBYIBFC76F4TO",
+   "beforeSpeedUp": false,
+   "contracts": 3,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 120960,
+     "functions": [
+      "mint_batch",
+      "burn_batch",
+      "redeem",
+      "safe_transfer"
+     ]
+    }
+   ],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "d735c3395f59510172cf5cf838823a1389b97cfec6bf24e580e9bd77d2b3e687",
+   "example": "CA5HX3D47PQZWC2E7VWXCKH4534P2NOJEOIXAWU47MI4QV2FQUYY3FLC",
+   "name": "CometDEX/comet-contracts-v1",
+   "beforeSpeedUp": false,
+   "contracts": 3,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    535680
+   ],
+   "check": 1
+  },
+  {
+   "hash": "226dae54f2c84b46306331165afc6a4938d22cc5e13227cbacc27f373aaf298c",
+   "example": "CAFNTS72NFYCACBWDXN3OIVRXKCOIOUDQB5GWER3G4BEK5N2YAVDT27Z",
+   "beforeSpeedUp": false,
+   "contracts": 3,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400,
+    1555200
+   ],
+   "check": 0
+  },
+  {
+   "hash": "72eb5d52c532e78ccc6c8a7f8523c458e03764074717172f69c2539e754ce624",
+   "example": "CA456UUXMYXTX6AJ4NG5PXZA7KIEDYTQIMPWBLIWIZXGRP3QM5QCNBKD",
+   "beforeSpeedUp": false,
+   "contracts": 3,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "c4c0d4750e245d3a8e85dfd18abbef0c947dfc0e786e18510f796b8a4211c837",
+   "example": "CBB32NVBEKSXS5GHGCM44HLKLCYKTDAZCVEVLABDCF3G5KF5G3KBI6GZ",
+   "beforeSpeedUp": true,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    51840
+   ],
+   "check": 0
+  },
+  {
+   "hash": "f11078394fd06b3992b4274611a7c47809707bdce61254cffa6dd40fcaad364f",
+   "example": "CAUP7NFABXE5TJRL3FKTPMWRLC7IAXYDCTHQRFSCLR5TMGKHOOQO772J",
+   "name": "solv-finance/SolvBTC-Stellar-Contract",
+   "beforeSpeedUp": true,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "41f0b0089d2474e0fb06621ebf80056a6bdc2a2a446774355ee55f8431e5b6cf",
+   "example": "CCQYCHE4XHPWIO67XY7UW6D2M5JITNMMWPZRML7LGTCUBUYOFFMZNNDY",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "3bd05dfa2bf65299d359e86a4672a45900e8c5768d9f056ad8da5ccd779bcd12",
+   "example": "CALFCZ4TY2CLHDHNJWCZX6JKYGUPV7P3GNQ3UVABXNE5JCV2E774APUM",
+   "name": "upshift-protocol/stellar-upshift-vault-contracts",
+   "beforeSpeedUp": true,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400,
+    120960
+   ],
+   "check": 1
+  },
+  {
+   "hash": "8db3c31e1105bda0e82f97905ee4a42e6e4701439736bd428c2d11cfc6dc26ce",
+   "example": "CABL7D4IPO7NM3R6XTRPR625DPZNKHUVIUSKJKRTAY43LQMNKMYVNO7Z",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "5261682e500cc6c7cc77e34cc584c1f216f2d1bda771255677dbfa8cb29d4df3",
+   "example": "CCRSZNKO4F3H45B6NPZE2ILXTUP3UAM7PSCNAKLAJO63OYGE2U557UCU",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400,
+    2073600
+   ],
+   "check": 0
+  },
+  {
+   "hash": "11329c2469455f5a3815af1383c0cdddb69215b1668a17ef097516cde85da988",
+   "example": "CBOOMLVN6JY5AZT523EBAKLXJBNTZHXXLQEBPOKQEXC7WSC474325NBB",
+   "beforeSpeedUp": true,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "f340242d143b42e273f628f44ccb907f55f5beb256f3de17de2c005fcdbc9783",
+   "example": "CB63RSHEF3BLDANXM7V2PLE5UXNWVHC75B7RYMJ24YKWA6SNZGWQPGBM",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 2
+  },
+  {
+   "hash": "1b5f4534a76322da2ad7c745f6900857a6802b0ca79850c35a03561df997785a",
+   "example": "CAQOE3KHCMVQZAVHAXHCTXG6ZMKH3EFZGDZV7HRP4QW3CTK7JIQTFMBR",
+   "beforeSpeedUp": true,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 2
+  },
+  {
+   "hash": "a14b7606884d4a493145600c1538052ef7fbd3ab509302c0be54dbeb06c96984",
+   "example": "CD3P4C5ALF5PCM4H26KQNDOF6OMVV4K4YKIKCHUW6J24KVWSN7ERV3GK",
+   "name": "curvefi/stableswap-rs",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "4d6abb0d5dfae9b2450c694e123f1f4f2e614bd109c6b383a03d36d49b2b6bf8",
+   "example": "CAF5RWQG5GSTEPD5XAKCUH2H77NWA4J6DNFT6TUP2NU6Q6VW3R6HCZYO",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    1572480
+   ],
+   "check": 0
+  },
+  {
+   "hash": "7a025b2a2f548bd295f11eebbfa146abe23affd530c7957f50cc74798b97a58a",
+   "example": "CA2NKVGA445VC3LY5TJTBM2OPRENDT2R4HT5BLGY62ENICHHE5TW54WI",
+   "beforeSpeedUp": false,
+   "contracts": 2,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "59ccbf5a2ef2abbb6449b73448d5559549b2c20ea3f9d8d665a25d24fdc9bdbf",
+   "example": "CAAFKBE6AMTERARISMMT4TCC4UGNO35XCKQNC5XVLL5WY5GRWXH6AMIO",
+   "name": "smartcontractkit/chainlink-stellar",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 3110400,
+     "functions": [
+      "on_report"
+     ]
+    }
+   ],
+   "storage": [],
+   "check": 1
+  },
+  {
+   "hash": "f0ccdffc29931abed6d77eef359450b183584103a3665be1f080f5f712b1542e",
+   "example": "CA526Y2NQWGWVVQ7RFFPGAZMU66PSYJ3UC2MTVAV4ZU7OM5BOPHDXUSG",
+   "name": "redstone-finance/redstone-public-contracts",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    181440,
+    51840
+   ],
+   "check": 0
+  },
+  {
+   "hash": "54eabcc15174841d9174bd995463690f906d53a4a148c6b9090dd99803693a44",
+   "example": "CASCOPETQOWD345ZXVCIM5MCH5KOX4COKTZQIRGMISR5DHCV5SW5SLMQ",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1036800
+   ],
+   "check": 0
+  },
+  {
+   "hash": "d6cfa312819aecce6ced38499ac27c2fdf7cf8f549f915b346264ac2346b0cf9",
+   "example": "CDEXKHTLZ24O7OIKNCUMA6I4KFINHOQQAHZ3RNYUH3THVKAFDLOGAXIS",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 1
+  },
+  {
+   "hash": "b369fb31aea78d4bae7678405b1b46fe6349ea1b9997cf643fb23ffe72865442",
+   "example": "CBQDHNBFBZYE4MKPWBSJOPIYLW4SFSXAXUTSXJN76GNKYVYPCKWC6QUK",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 120960,
+     "functions": [
+      "config_global_rewards",
+      "config_pool_rewards",
+      "fill_liquidity",
+      "get_reward_token",
+      "get_reward_token_count",
+      "get_rewards_config",
+      "get_tokens_for_reward"
+     ]
+    }
+   ],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "e2acb145fa324907437321dd2d1ad0d51e5dd5f07bf31f25f89bf30896a95e31",
+   "example": "CCKXBE5GKJOCE7IKL64HLYKW3IJSUPVOLC4CS77GQT5QQHDZLDYV3DFT",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "24fd221dfdc1f29a69eb7840f0ef7c6b91addd7503b46893560b5a2b56f6c765",
+   "example": "CCSPXH3TNN72F5V6N44XT3BMGH6ZO7REUEJOFLFH6AGES2HGCGESW7YF",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    535680
+   ],
+   "check": 0
+  },
+  {
+   "hash": "4b3d9f6b09f7127b0ce81b0ce9d8428f3f960e4e3ce13c11c1cbb446cccc9e73",
+   "example": "CCL3WITWFFXIHV2I52ECV5DPIEOFSTU3PBPR53ILPLF2IP5KHECXRUTY",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400,
+    120960
+   ],
+   "check": 1
+  },
+  {
+   "hash": "05a168e4cd480e597e486080c6b5f793680540292cb4753a6b4d29c7cca6693d",
+   "example": "CDW44DSP5EQBFC2IC5ZIRFC5WIZDMKL34IUFI6FZ6TIE446C6YAT5YTS",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 4
+  },
+  {
+   "hash": "24b28a78ae64758ca23490bd2bdb8011ac0daa7ac8ab9aec0988d81ae639b2b6",
+   "example": "CC5OMVQOI5FBNBCNPAGATKK4QMDLP56WT3TTDBLFEKHUUAVE36V75C2M",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "be761ec538bdd8e1c2b9cc5023ba3d88d18f638ccb89f8f61514fa383d14a37b",
+   "example": "CB6ETWUYUVAABDYEXDPWDFKPUUHGYCEUP42X5OTUHO4PP2JFWEHCICMJ",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "3078e41dcd71a4d67404b7e8bc63a092523209efcc2091abb508b20927f80443",
+   "example": "CAYEDQP77XRVCJU47XYI23W5JQSHI72Q2SNAO3HVLY7OKB36JQRM2HQ2",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "ea176d513db5d71d0277189f8cca3b17a8933d819db98ce72a78b57e6864857c",
+   "example": "CBVLXQ7PP5CCZ6DK2IY6FQFHYXGTR5J3CY74COIZ5VNMRDZLIYDZWBMT",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "131db85e62b0f7e3683bf4b5a6ae22b801d9acb2effd5cf3d78e9921b77b7c94",
+   "example": "CCPGFQUTSEHDIQODRE3GJDNE64A35HZ32L7LPDN7GXOCIYNBJSMS6V6B",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "f4de70f678124ba1f17642e07b7a06355deb468e0df573b8897269258fb0ff1a",
+   "example": "CBGHLRSX5D5YMBPNK4ZGMUTJUHFIT7YGXGJURM5LFNZ7B6WNSXLGS26M",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200
+   ],
+   "check": 1
+  },
+  {
+   "hash": "d221683a32846eb77000b82fd172f95467f2c3c6f522272758e6a52cbb2a847a",
+   "example": "CAI5XNUF67WFCLEZINO5PRYPIG5ORKM36YQIVJ7GASHNBVXHU57NPRAQ",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "2eff6a590f4253b156f452ad6a28d7c7c9ad5cf10463edcf2074625c968640c5",
+   "example": "CCFAGINF6GMNNPIHXDIUM6KOSDMTKIU5J67O5Y75MGOJAYVOVHYUP5ZB",
+   "name": "zenex-trade/zenex-contracts",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 17280,
+     "functions": [
+      "accrue",
+      "execute_adl",
+      "execute_liquidation",
+      "execute_order",
+      "execute_vault_order",
+      "update_adl_state"
+     ]
+    }
+   ],
+   "storage": [
+    2073600,
+    794880,
+    535680
+   ],
+   "check": 1
+  },
+  {
+   "hash": "a2d0e1be0cbff60eb7f96d5ac28128b97534ea1869ba768bff6fba3625fbfab9",
+   "example": "CAKA3NBYPC6OBEUEGNIYGNYG3ES2GPQK736B5SR7ASGUXRDAKXI2JCQI",
+   "name": "smartcontractkit/data-streams-stellar",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200
+   ],
+   "check": 0
+  },
+  {
+   "hash": "a6c1acc6e367e46535733ce8a7320c718616ed42f762cf2f1a0aa77ac6e056f6",
+   "example": "CAE2G5Z77UP7GYPYGFOWFGW7C7J6I4YP2AFGSADRKQY62SYUFLPNFTXL",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "99bd0ddc506ee13fc4f433f0627092034dc38f4773ec16930a1823a1174431d4",
+   "example": "CACMENFFJPJMSDAJQLX4R7K3SFZIW2LJSE3R2UMLGSWHFHS353FVXAZV",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "00b1b70550f887bd87835270ddee76307ced7a00aa6ad354ed744bc0544a03ac",
+   "example": "CBZL2IH7F6BIDAA3WBNXYKIXSATJGMSW7K5P5MJ6STX5RXN47TZJDF5T",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "ec1111f698a2da057ae1dd56712b3cbff2df587396e264d3e04cd6847b09bc0a",
+   "example": "CB6PIAMD6VPZEI7CMS4PMN6RL5LBTRNAO2ICB7SFXATKKIETOWFZILW3",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 86401,
+     "functions": [
+      "subscribe_fiat",
+      "subscribe_stablecoin"
+     ]
+    }
+   ],
+   "storage": [],
+   "check": 2
+  },
+  {
+   "hash": "9467dbe879165315568ab9868eb997a9ed807f9f6fd226aebf90e016d395b1fb",
+   "example": "CCIGFRCEKN33YOGN37URMPPCWLJ43U2BXNHCLKH7LKUXJJAUTJMFVASK",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "72138d720c2d89831906a5f6e88dcf832abda02125fa32e9f0ebf1714041901f",
+   "example": "CARVQXFP4JF5ELLXUMQ6DALR346YVGBMQOHB4ENA7SSVXAYABXLBDDC4",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "4c3db3ebd2d6a2ab23de1f622eaabb39501539b4611b68622ec4e47f76c4ba07",
+   "example": "CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "7cb2a16353ffbd83a5a180279a7ea87592e6e27b9889bb6623d0759743c1f105",
+   "example": "CALU3LXG6NI3LREMGX6AWTUV4WMSV6HFBUMR5AKF52B2J3ZK7QUZGRV4",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "b38a98281f328d02f8eb741bedf27bd8698fd5f69980cb12dee66f92b5dff959",
+   "example": "CDXOHZDLLF6AMQ5NLZQOWRSBQIJBFPC4KWQ6SOLKQSQOP2EYDQC4E5IB",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "4a9f1a8cd8c6febcc40c7bf1f701a8fe70be06671f60d1829a66ff96dc9854b3",
+   "example": "CACHCZDKEJEMRP4RPQTYBYCM7X6ZXJIVMXECVWVSVZ6ITP5UMCKGGDS6",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    120960
+   ],
+   "check": 1
+  },
+  {
+   "hash": "d4affd499dcb751eabdc9cd790dc53279b7f561a80a75d8f9cae0a586a017966",
+   "example": "CBDQRFSKLR5535Y5MHHF25DUSKJHIB54EXLRTNZVDEI24JW3FIA5AUZX",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    120960
+   ],
+   "check": 0
+  },
+  {
+   "hash": "2aaffc33c50e0c7968eae98ad2bc39434b165c72317fcf52e41150836da2e3c3",
+   "example": "CCCUDVUXYBBY4EST4NXFWFQWNTZZCK5XSUVEJJDHZJMWEIGCQ6ELLYUQ",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    120960
+   ],
+   "check": 2
+  },
+  {
+   "hash": "e8c57a06806a459b65d765cc878845b0a35089eb9c290563225eea32920874b1",
+   "example": "CCU4XSIH2U4P3F42HW5DUIOCKFMMMSGAAKC4I4NSEIXUU2BPPWHMSHJX",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "a007fc159ec8ab050d0b6023219990271d1945cb0ca2645cb35b882e8b6c14b5",
+   "example": "CCRVIC2R4W5XZTVBPQR4UNGZAFSVIFDLD64B6RPX2262F36P4ISEE2F7",
+   "name": "reflector-network/reflector-contract",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "ccbade3fd924c5502188092526aa38be4ae517cd5f7d390f4cb793b7fdb5dc80",
+   "example": "CCTRZALXT26HD52TSOVQ7LTP7QC5WRZ4QKTLYSMEQ4GVO77AHGDD24LF",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "ce84b965f3fdbf4ff9ea4c28813a7a30d6dd65c69d0d1bc19834d907a5e0d27b",
+   "example": "CC4UQND4XSP5MBHYOKGGJZQRONSTSJ3OF2EPEGA5QMCDCCZFLAE43BWJ",
+   "name": "VoltaHQ/smart-contract-soroban",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 120960,
+     "functions": [
+      "invoke",
+      "propose",
+      "vote"
+     ]
+    }
+   ],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "fdefad64b96837147e1c333e51f537b696eab925e9f147e63d597c04e3c903f0",
+   "example": "CDXQ2ITYYKRS3PXQS2LHJFU5AKKD4GJBI4OEQ6VN6367OALFSTCGLYNB",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 1
+  },
+  {
+   "hash": "ba3dd4aa6e201d633f3df5f9c4b7d8967dfc80eddd2ce92ccb582bff6a4a304a",
+   "example": "CDRF6L5VUMRXCAGJJ2OCE33JKUNCMXJGBJLH5GSKVBX7VQLRJOGFYSEZ",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 34560,
+     "functions": [
+      "settle_fills"
+     ]
+    }
+   ],
+   "storage": [
+    535680,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "ca6b85a13e53353912aeee2d4742830fc58076660dde64fdad4a6afbcca9674f",
+   "example": "CA54LVHMAY7HGLMVPN4W72XJB4OGKVZBZX26FWN6JD4P3HJFWQUQEHJO",
+   "name": "Into-The-Block-Corp/StellarVaults",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "64aba0d3586f4e18ac2db12fa30d05a2a662682717295848ae47d3e72fedc931",
+   "example": "CCKFQRQSZEG7DMY2XUD5QRPNRCLR7WZ7QYJHGTSC4CVCP4BTGOY6HLFK",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400,
+    1572480,
+    535680
+   ],
+   "check": 1
+  },
+  {
+   "hash": "aacd255de2b49962d997b1089163708e472d508e7fcfaea66da299f2f07c06ca",
+   "example": "CAMWBJX5K7XDPIEAMPHJZLIP4MF5MWB2SJKAEAFE56L2KE6UZWOTKKGO",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "2f91a70d1a90673e280644e0489923858d135dab330fb5ef8e32e64029ecabdd",
+   "example": "CC2RBGYNCFBCVENIDL5BFBWPH4OUZM2UA3OD2K2N54GLMWCC4KWPVAGO",
+   "name": "Matrixdock-RWA/RWA-Contracts",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 345600,
+     "functions": [
+      "mint_to"
+     ]
+    },
+    {
+     "ledgers": 172800,
+     "functions": [
+      "request_owner_transfer",
+      "request_upgrade",
+      "set_delay",
+      "set_gov_delay",
+      "set_operator",
+      "set_revoker"
+     ]
+    }
+   ],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "a35b7c1838c1e83726c5859631529842778cacfd5eee9062077d53f211b99d92",
+   "example": "CBEEWINU3JBQRVNQWEWNGIZL4ULMCCQT3IBZMLKGD6S2CVNNTYX57SXD",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "bfab576fb405952fdeb0c502e3f662668601f3b63111bcf034c240cea4b6240d",
+   "example": "CBALMV6TGG7IO7HBSSEA6L3W6SZWUVFKEXIGKC56ZE72NNPEXV53QX7X",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "27b2ef8c7288da0bf5cd997cb7ca02c71163b339c76c496ed7985994b25019a7",
+   "example": "CBDBMIOFHGWUFRYH3D3STI2DHBOWGDDBCRKQEUB4RGQEBVG74SEED6C6",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1036800
+   ],
+   "check": 0
+  },
+  {
+   "hash": "5f85b5ca8888347990b7d6384a3c73dac1fc652f93086224d78dbadfc934d729",
+   "example": "CDZNIEA5FLJY2L4BWFW3P6WPFYWQNZTNP6ED2K5UHD5PNYTIMNFZDD3W",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1036800
+   ],
+   "check": 0
+  },
+  {
+   "hash": "d68610690fa381aace03f16ef591334d61e808bcba0ac9e3a15d76df492aff24",
+   "example": "CD6VSKXB4HY2DWU7EP2PUIYTBJBJ36LDJXEZN4NSXFYF5YP37DDFX6NF",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1036800
+   ],
+   "check": 0
+  },
+  {
+   "hash": "4e913acc86907415fe639254153b70db9fa3826ced865a9ab8aee156e77efb37",
+   "example": "CB4YHF4ESRJ4XZRXISLXSUZTYY6YPBPZ73MZWSTUWY46DKYW7IGLHGF7",
+   "name": "AquaToken/soroban-amm",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "5b666c7503faf0f05978677b9b4b8810fb30cf8bcb5610a3e7abc750dc58a286",
+   "example": "CBH7TKSKKYF2AXSMRUCM5RATSB22PVZPBVWN6ZDCHCH37TKR3DKE4XAA",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "dcdc0b1860799629c7c88804955dd7373cb6febaf069e2ba863e98ebbaa95c27",
+   "example": "CANIE64BDFKLHROLOIY2KTQVBWUZNUKZP75DLXC272QM7TIN5N3M4LVA",
+   "name": "BLNT-Protocol/blnt-backfill-contract",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "7c3d3591b6227827c21a0fe0da5df402bd55394fa5ed38c0bbace0400a823ddb",
+   "example": "CBNRUFL5KYTT7TQMYKRMHQU5KY4LDQEUVXLI6ECKJU7OJGHC3OLGJFBV",
+   "name": "BLNT-Protocol/blnt-lockup-backfill-contract",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "6d9ee15677d285d355ffbe11d1d80cf59a62aeba9589248522d396859459af42",
+   "example": "CBU3C6TN5KZNDKY54P52IH3ED4WINZI4NWLPE2K2QH4IXAANULXHUSEO",
+   "name": "BLNT-Protocol/blnt-lockup-backfill-contract",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "0469cfb445bedd87478274f265c8776b32cde1e8840fca4684ffa1dc4d5a750f",
+   "example": "CAHCUKBPTW5DR5RNXOHCTJD5U76A6EEZXYZAQFRQEEQRXQ3CRUZ6Z3MO",
+   "name": "BLNT-Protocol/blnt-contracts-v3",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110399,
+    1555200,
+    794880
+   ],
+   "check": 2
+  },
+  {
+   "hash": "cd92789d86a578432d2a2a15380e6979a2a0c27f7904ac5cf41fca5aa85b8443",
+   "example": "CANSTTPOGIB5S2YYUSTVORV7QO5L5KTLQAYZYUQEAIEYAPAUT6RFDP4M",
+   "name": "BLNT-Protocol/blnt-backstop-manager-helper",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600
+   ],
+   "check": 1
+  },
+  {
+   "hash": "808dddb5cc44a15a9f0e657087d65960ce779e9214802de119cf5ac614e98928",
+   "example": "CBXRNDQMAJFG4VUKMKFEMFS75UUXE2SPSNV4LEEFCSNBCN66PYRWBKXO",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "21534f49239e7f59f1c0f17d52ca486110f04560fff67d43d27bd88320e4cee6",
+   "example": "CCQHR2UUZJIKGNNMKZZIE4ZUO257WPXUUB6GG3V45FKDXEVMNMDSOLPE",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "582088d6b01f2de2c87b625e04c6493b02566905be807fe1fe33009e068a87da",
+   "example": "CCPDNHLRSAS4GXSDOUEGOWJJSBNBRQYFEW3OF2JIT74554OWVI7MUNNY",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 518400,
+     "functions": [
+      "revoke"
+     ]
+    }
+   ],
+   "storage": [],
+   "check": 1
+  },
+  {
+   "hash": "b24f28c6e1a449886ac261e1e9e6ba571ab3f0abbb5998bf8fe3b5c0e32db785",
+   "example": "CCYJZVMD4UFB65O6NRDBS4Z6N6MII2C2MVTCXLDGN5644H4DZQJZFDWP",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "ca34e419a25de410fbba32e9d6f930d9315bd123688efe498d614cfd536c6d84",
+   "example": "CBUVUGE7HY7AEBCYWG2GV5XCGP7D3THKR7VWCOPQEXYV2N45WWYCHTLD",
+   "name": "zenex-trade/zenex-contracts",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    535680,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "c43732190e507b9a0c6a7a8ee644cfe159103fb2029b2d42b9457f85e580b3e9",
+   "example": "CBXBQ7SI5UOCDFGUKBAQS4HIZOUSVTSJYY4L2ZJRBHIYCKDDC3PQ3QTB",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "86ab873c3640faa0da681de9d2ca7fd5dd41f5ae1f8a8e17c32d58d2fb348ce4",
+   "example": "CAOWXZ6BWA2ZYY7GHD75OFKADKUJS4WCKPDYGGXULQWFJRB55TXAQNJG",
+   "name": "rajdeep-singha/sXLM",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "4edd745f5fbf4d103edb55041efb8e6c399f66d43c0b6d38b781e63c432b6c8d",
+   "example": "CDMIM23WOUL5CZBKX3GOA3V5R5AMVIMTCP52KCDQORWELAPLJ27WZCHL",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 1
+  },
+  {
+   "hash": "f9be3fac69ce0ef55331c111c213ff7178ed98e3f57dc88e81b188376553cb75",
+   "example": "CDU4M3LDIOUJJ5F3YXKJ4EJEP5VPRPG6N2LJ5HOQIMN7MNGL3NS3EGUY",
+   "name": "stellar-registry/contracts",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 120960,
+     "functions": [
+      "batch_register",
+      "preauthorize_account",
+      "process_batch"
+     ]
+    }
+   ],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "9f9b1f8baf9be725465e23a8bf1d864af480a2e8ff6b15de2aaec8924835ccae",
+   "example": "CD2GCABUASQQWQDEYMAVIZP7RPZSSOEHX4RBNUPA4PDRX4CVBHGVFF76",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "c725485aa6baf94d4cb64975d67d242e5069376d2e2a5b04c1651ad8706f56ba",
+   "example": "CCZF6EUIP2ZYSDX6SXMJCIYDQBXKJWMFJ6OJCYBGFZVT4RSK67JIQ2GW",
+   "name": "Templar-Protocol/contracts",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "280027b8a16ea4ab58697b3b95d29ee0caa7c439cf445b3f771ec1d10bb4df88",
+   "example": "CB3NZHYFSDHB7NBXFVNQLU52SEQB222GSFX4ZY62HJWKCRT4E3N4M2TD",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    535680
+   ],
+   "check": 0
+  },
+  {
+   "hash": "3ab60a613d8d982748c9a3aa8cbfebd5b231938b648eba94b8573dbb38020b2d",
+   "example": "CCC45KQ4DQ2FIDYZUILUMXNZPKDN2ZB35HO6JNUIHRKOTUHOCVAJLFPA",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "0e1d36894303d89a38e2acc9c82986593405b23ea84948a08c3932c5fa1242e5",
+   "example": "CAMRBSCPIVXNI3EBCW3FGDENA6BPL4TBVG5Z5LHXTXY3B7SHSBW26W2Z",
+   "name": "AdamBuzzard/mux204",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1036800
+   ],
+   "check": 0
+  },
+  {
+   "hash": "4651fa54cd3a562e63b5ceac21842c50006189add61b99b9ce1fc7dd7b25c054",
+   "example": "CDRLNAL3LHJJ5T7ZGIVZBODQ5GCDDCZP6RGHEZAGKAFNKLE5INLGX6B5",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "b068fcfa6103a2686997939d1942629c9f97ce941df85109fd0181f4622e9195",
+   "example": "CDFYI7KWMOBOIF2VPOZ7D2Z7UNWQ6KDJ7HTGPEWY7IC5UIYGPUU4227X",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "c1f4502a757e25c611f5a159bc1ab0eef64085adac6c68123dca66e87faffbc2",
+   "example": "CCS4AZ5ORM6VLLPJTJUFRNXWBMHOO3L5WHHRPL2ZMILE35ZDMQFHOQMJ",
+   "name": "blend-capital/blend-contracts-v2",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    794880,
+    535680
+   ],
+   "check": 2
+  },
+  {
+   "hash": "781c261fa2433f8c7fa440f108ffeac83a467093e15a5d37cdd102e9fd88ec25",
+   "example": "CDGO3D7DM6WEIL52W37BB72UC4ACJNKA6DSLPZKV5SPNVYJWHUY4I7VH",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    535680
+   ],
+   "check": 0
+  },
+  {
+   "hash": "8abc28913035c07411ed5d134e6bfeab4723d97ddd4d1a22a0605d35c94d1a36",
+   "example": "CAS3FL6TLZKDGGSISDBWGGPXT3NRR4DYTZD7YOD3HMYO6LTJUVGRVEAM",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    535680
+   ],
+   "check": 1
+  },
+  {
+   "hash": "e9fb63faab03deb3a2a18cb70dbb0353ac15257fd1658dc33def766b32e8c321",
+   "example": "CBOQCQTVJARKLART4MQ3GXCA5TVLBD24MIK2KIXQQHURX5AKYGWX6W7U",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 34560,
+     "functions": [
+      "update"
+     ]
+    }
+   ],
+   "storage": [
+    3110400,
+    535680
+   ],
+   "check": 0
+  },
+  {
+   "hash": "fa3f548b5be725a66976a7f88ded6d93eb8cab4b30a0e639d3a25d317793f3b1",
+   "example": "CBAM736S3AM3MFVS24PATISSJUOAIE4YFYSGWSBH3ACBWANA7GWODLTG",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "4098a4b7331bc965731333eb838649add4cf2fa786cf7d3c693dc4ad88111029",
+   "example": "CDZHPQ5TLEXXLMQGW4ZHVT7IAQBEN5ZP3ACTS4X6JSK4PZP4IOGHAQ6K",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "a51afdd3b3111a5597bb1fcb2aa2343b880dc0dab3cecf28627dfa2890981366",
+   "example": "CAC5JYQ2XEEVJ54EXC7KCG6MTARO5CSUQ2WNKSOM6FALCCU5UTEIWGR4",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "4fa7d99dee6fe99cad5d07a46ee39e437dc287e53e3ab1f3ccc0aacf7e6cd6c5",
+   "example": "CDSO6FQSBJ3U3AJHBNNLHHKSMKTTDDN3GLGF3KZTMXBFV7SVB43ZJERT",
+   "name": "BLNT-Protocol/blnt-contracts-v3",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1572480,
+    794880
+   ],
+   "check": 0
+  },
+  {
+   "hash": "835e79c16917c762151ea8049f0fba007578b196ddbc52ca352a6aed8e384f69",
+   "example": "CDO3ALQ7ALJETPJSYI3TE5HEO54KGQ4YIELAVS3AI3LF6TABOKCKUDB3",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "8d63693f0412b27cc9b836a8ab30b4fedc3a702a4afb399d82f1c123e880d5e6",
+   "example": "CCYPUEAYP7FTLUYAL6Y6I6HGLXSJPPEDYUHXL74WQGWK4NLF2BZWXQB2",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "57c3cb3325c8bec967622064f751673770871cd755f5c7f5d8099e2cc95bef3b",
+   "example": "CB6VRDSFEWFW3VVY4BVTLZ5BLJQLXBGRV4HC6GGMEQIHBEXW3XJR7ZYK",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200,
+    518400
+   ],
+   "check": 2
+  },
+  {
+   "hash": "118bfc56689dde4572825c909724b96d1c1152cffac5ecd4769bc815fb7c852e",
+   "example": "CC7JL562I6636IBN4YLX5FYQSIFGJGYX5BXDUYPPCEN5HOC64LZDLKPR",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 138240,
+     "functions": [
+      "cancel",
+      "execute",
+      "schedule"
+     ]
+    }
+   ],
+   "storage": [
+    1555200,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "afb5dd0e8f030e4c3d88ac4a763fdeb782211994e655b6dad740381b4fafb43d",
+   "example": "CDV2Z4NVZDZ7UOOIJM6JC75RP3NTQAEBIS2RT7UGGN2OW4JNOZ6XA3IQ",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    120960
+   ],
+   "check": 1
+  },
+  {
+   "hash": "2411385509a00aeab0aed1236fb9cfa07106fbd8675232382bb15b6b07c704b9",
+   "example": "CCQLLRE5JBAWYCW3KTWOIWLMFDUOKROQVZNSALQMGOSXNW3ERUOWTZGK",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 4
+  },
+  {
+   "hash": "c1e1fce3259166b6bc17ff0085319bb7a312cb4d4ab1dded98e60ae32a43a7ca",
+   "example": "CBOWOLFSDM5PZXNFIVDMP5NZ7U2GSIHED6H6R446QOHF266XINKUMMF6",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 4
+  },
+  {
+   "hash": "be3918f0285d672c7205997197211102b1b68cc7722497becbd8a1ac932b99d4",
+   "example": "CC72BEVVKHQ57PB5FCKAZYRXCSR6DOQSTN46QR7RZMMM64YWNRPDS24S",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    2592000
+   ],
+   "check": 0
+  },
+  {
+   "hash": "ac14d1e42a125034715594c474e7f467f2624d4b3cf5e41ba7cd8804398bb8dd",
+   "example": "CBOU2RGFYP465TEWUHWYORFIG5JA5K4HZ3JXGJXTYFMERMKYJOTLWB6P",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 51840,
+     "functions": [
+      "request_owner_transfer",
+      "request_upgrade"
+     ]
+    }
+   ],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "7978a6dbc1e776ec8e3e6c0feae9925435528a887a9795024d0aa176060ccd93",
+   "example": "CD4P3JGRQYNBB7WTO5IJPFQZ67XL57KDQYUK4BJ55N6QHJW4SMYLBKPS",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 4
+  },
+  {
+   "hash": "afbdd28741b14906948bdb6d95c90393c63b51b7e5b9e09a64196316992c5f5c",
+   "example": "CD7LJGITEYTOAVKH3PPAVOBWXLMMFGK3NN5W4QAXFJLNSNS4R46TW562",
+   "name": "m0-foundation/stellar-minter-gateway",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "53e90a0ce808f290dd33cc617e4256c813f8652112e8055c45d3eed95e4cca1b",
+   "example": "CAUCMIN5KSXEVZ7NMXR3LZATGD5EFIEUI5XWTFLYRO2R5OTXI22WE5JX",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400,
+    2073600
+   ],
+   "check": 1
+  },
+  {
+   "hash": "da45a8cf3d2acc2c7a750c1a7800335c879f1dfa3c8d0ab1924c8a237b3faac8",
+   "example": "CDCSYF3K4P4T7HFKJILNX4D23MYYI6MBJNPNFPYOW2PQRIZQYN7GGFJV",
+   "name": "stellar-registry/perch",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 1
+  },
+  {
+   "hash": "17076dfd48ae3806bb70a0ac503e791cd568fcbdf781e3e6e90073076bcc1238",
+   "example": "CB4CEBYB5ESC4OHKWUK4C2EGMNBWJAJ2ANAQ36BCZXC3FEOVVSOVP2OL",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "ebad9a30db7f22f11743c9857b86ba1784600f71fb4dae5236f5139d3e465e59",
+   "example": "CAVZK26ERVGKGXLQGEOKPAQGIZS2YKN4BSXOYDMUY365EV66ZNSFEDBS",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1036800
+   ],
+   "check": 1
+  },
+  {
+   "hash": "a35b542fbc296d8638946dc4d1f12773dd7b3efc3330f3b78c8ee8472fdb4e03",
+   "example": "CDCHOQZ3JMOK72PXFIDN5ICX2CHE62H4SRDUIA3HV3JSEJMZNU5O33Y7",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "b56aedeaf80c3d4b7c4c2ddf3893ac47c3ecff1a0a6f19152ca993e5bb294414",
+   "example": "CAQPKW5AUPEA4C7OERZRUCBWT5RZDSETO4PR5REVRC5MT4CF3PBSKXQC",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "cbbb1bde44acab147b7e2eece89350ed37fe79f33c4b8938fba89c2583a6b52f",
+   "example": "CDCNXZHYWRDHNAQEY5EX3WCF7BCWVJBS64ZBVUGRTQBFTHUKG6NAXFTR",
+   "name": "lifinance/contracts-stellar",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    120960,
+    34560,
+    17280
+   ],
+   "check": 0
+  },
+  {
+   "hash": "b8ec4f8d59e71f1a8a1140295d2974b5a7723cf1d7b4ac5183c8bbe8b52ffff1",
+   "example": "CCVENFSVCBYDHVOACFZXMNNYVOZ3LKXPZYU5LUI4N7KTXOKRVYD7F3TR",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 2
+  },
+  {
+   "hash": "2c2daf0532b24fd00a03222701c7a22b45958f378b807391dab0852e098e18c6",
+   "example": "CBWY75BGXII7KOCWWRHKCJ5LXOZZGKIBS6SVYJODYOIMWQ5WPRFR3GGV",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "a0db88b6da6f83bf1c2c8fafcc8fa9cf9d2abc7f8507d831d086aa2c6ad5fc1b",
+   "example": "CDHVVCZ46PXDTGZ6NZJCS4544ZHYIVROAOWEDJNXYXPYA2MPWXQFMTR5",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "4d58f7636897d21ad015a28953ba6e16b8d56aaaeebbd50678e4382e2ed74733",
+   "example": "CCQXTY4EG56OP7APGGJSY5YITFNSXWB4EKPZ7KKMYEHW7BXIKW44HSTA",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "c9dd75159ce9d7b1b65cdf57d0bc1ab6dddd38c950fee65577dea4568818598b",
+   "example": "CCAYXH442P45YB2SEJ4Y52HUTNOHNWN3JSGIG7RQ4K5ZB4TUT3KGGUPT",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 2
+  },
+  {
+   "hash": "91060e9c28257fef68a650d7a1174baa6e46913137f261a3f2da2648329ea7b1",
+   "example": "CC6QAV7JEG5MYRSPO5Z65E5G2M4ZB64BEG2ZXIZXL55TQT35JDI2LC6K",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 1
+  },
+  {
+   "hash": "16f869eedfc77896edf1f6efb48ae4224d3ce7019cee4b2867e9cd54d1541f02",
+   "example": "CDFQDDPUPAM3XPGORHDOEFRNLMKOH3N3X6XTXNLSXJQXIU3RVCM3OPEP",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    535680
+   ],
+   "check": 0
+  },
+  {
+   "hash": "bdee9493a0b2389721129295f5cf374637794fd530263a309c29fda315a4420f",
+   "example": "CDYBU45O6BUGGY3HHWNANIQXHGTVSKJA2CKGGOCYPHJGCH4X2VDUOCZY",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200
+   ],
+   "check": 0
+  },
+  {
+   "hash": "74ff76ca61f8e62de42fc3fdf5fd68fe969b6974fa362081ae1f4ffef5e2cffb",
+   "example": "CAWCSG77AY2W24QZ6ZXLHZU4UXEFHZBM6EI4A4IF7JB5CTY4XND3TI6C",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400,
+    2073600,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "4debb9d521516cc2b826bef37720ac2fb04f0d41e9c053f7c34f2163744e6639",
+   "example": "CDYTCD4WHQE33FL3N7Z62WVUGFOPAVDBONVNL3T6KMJ7S74IMVLUTKQA",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1555200
+   ],
+   "check": 0
+  },
+  {
+   "hash": "aa4135922bc59875c622a8486c3d1f2efd99cd70b3c7cd68d8876a6dfd7872b5",
+   "example": "CCQUHJPWYE6VM66VHNARHIXG2D2YVCECSS4KUCDLO4B3AXZ6X5A7KR5G",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400,
+    2073600,
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "db501e376ce270b41b94589ad4e9aebad9dbd755e024b570bf51666bc67096c4",
+   "example": "CD7FV6KL2WPISAR75NSZS3RJZSD7OHL7TYARSBGOJE4G6ZNHT7RU2D7P",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [
+    {
+     "ledgers": 17280,
+     "functions": [
+      "attest"
+     ]
+    }
+   ],
+   "storage": [
+    1036800,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "bfe43d2f97d9497f7f907cb6548dd0ca56d3788e9db1eb377568877887489577",
+   "example": "CB536RA4DTTGUKZPKZ2OJY4F2X3YPEKFMMPAPGEVL7XIBZIB7GEGTDBQ",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "47fdce86e8fb24ac4cade3b7b20af6102a33dd880059ef133c5850bb503a162f",
+   "example": "CAY3YZIDMZKX3KKIC5CNP6EA4QA5OKXJPNAAYEUSGKXJRHFZXJYHEIQR",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 4
+  },
+  {
+   "hash": "e19dd194580f528b5922c279ab230fbedf5193de8b102288e139c74941447ef1",
+   "example": "CCUPYJDDLBADZCCDPY7TDE7N2HQD4S5XJZRWBGMF7ETNW427OXJ3EUP7",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 4
+  },
+  {
+   "hash": "6c58ff68966684e373c12dfcb053c2d593ef115a92f5059db96a3b18edd29c5e",
+   "example": "CD2AZ7QNAV77GANJMOO2PGNZORFOZZ7BUKBAXOXDGBO6TJTOI2K5ZLE4",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1036800,
+    518400
+   ],
+   "check": 1
+  },
+  {
+   "hash": "be969de545da89a04508e4952e94a53a77e76ecfa67d74b23fd56e0be42290d4",
+   "example": "CARTUL5AWDZYBSN7HUUJZSKCAKCIAKM7M54Z76G6KRYCK4XPR3OHUQZ4",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 3
+  },
+  {
+   "hash": "85ecd825d225706eec26ac192bb80cfbaaa417aeb2ad712e8dae54e0283564c4",
+   "example": "CCVNCR7AQGYQJQ7XCV62HXU7QV7H3KIZBAZFYUORWWQW7KQY65KDHZ3D",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": true,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3110400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "9806c12b257cf57aed19c2b00ad510fa14a8acdbc1592a885e5ef2dc59d26429",
+   "example": "CBT5JMDOUAU3BJF7YZR42LVODLMZSQE4LIJUJNUBKEC2VZOXIF4JFBRU",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [],
+   "check": 0
+  },
+  {
+   "hash": "d43e73e9b8d93e429e2dc78cd02ae2ed836ea2c07b0009bc74fbca1c453a5432",
+   "example": "CDLQ7G44CU7D63L6HH3RZFYWDAYFYOAUBZBIZBMCPMBZGKSV34MDFVXY",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "71648e1b8ee1231ea03c096257ed3c6d55478effbfab77b8e587a5139ab84cbe",
+   "example": "CCIPXIXFEUM6QKFOLO57JH4MOFMWRBI2FPTD3QFAVXJJ2DUPG2MZ5KAW",
+   "beforeSpeedUp": true,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    1036800
+   ],
+   "check": 0
+  },
+  {
+   "hash": "c8d8136a17c9bcd0e67643b9f0b11658ab0fa43366a386be537a2ce8f7cc157d",
+   "example": "CCADYL4DOETGOAPAZJLRKSNYRVKW5OX5BGROK75GYDDY4COCUHT7DZPI",
+   "name": "KuvarPay/stellar-subscription-contract",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    3075840
+   ],
+   "check": 1
+  },
+  {
+   "hash": "d501d20cfea6676b51ff341b408bbe4e406a17e4a21516064d8ea9663994088e",
+   "example": "CDOAKNTCQZSBQJY7FFQI7RUURJKY37KYI6GV464H2YHTDJ7DBI27F4J5",
+   "name": "zenith-protocols/zenex-util-contracts",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 0
+  },
+  {
+   "hash": "6281ecdb2805f07891e261190609dc3768660a9eda4c6d7cf5518d4545ef7646",
+   "example": "CCCGZVZQJXOY5ACRUJG6UBXDMPULDJ3522GTK2IM7ARKMWE7FUUUUUUU",
+   "beforeSpeedUp": false,
+   "contracts": 1,
+   "partial": false,
+   "clock": [],
+   "temporary": [],
+   "storage": [
+    518400
+   ],
+   "check": 1
+  }
+ ]
+}

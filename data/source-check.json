@@ -1,0 +1,277 @@
+{
+ "checkedAt": "2026-12-25T03:49:04.398Z",
+ "programs": 21,
+ "lengths": 46,
+ "foundInSource": 46,
+ "otherLengthsFoundPercent": 39,
+ "list": [
+  {
+   "hash": "a41fc53d6753b6c04eb15b021c55052366a4c8e0e21bc72700f461264ec1350e",
+   "repo": "blend-capital/blend-contracts-v2",
+   "lengths": [
+    500,
+    400,
+    200,
+    2073600,
+    794880,
+    172800,
+    535680
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "0e4f8f45b94e6b0d017a496ac5620ad0e3f866533cf45acd2b070bedda1e7356",
+   "repo": "BLNT-Protocol/blnt-contracts-v3",
+   "lengths": [
+    500,
+    400,
+    200,
+    2073600,
+    794880,
+    172800,
+    3110400,
+    535680
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "25fc306065cbb9b05461db78ec259802cb916053ba5b3ab911b0a72dd1a81439",
+   "repo": "reflector-network/reflector-contract",
+   "lengths": [],
+   "notInSource": []
+  },
+  {
+   "hash": "d735c3395f59510172cf5cf838823a1389b97cfec6bf24e580e9bd77d2b3e687",
+   "repo": "CometDEX/comet-contracts-v1",
+   "lengths": [
+    2073600,
+    535680
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "3bd05dfa2bf65299d359e86a4672a45900e8c5768d9f056ad8da5ccd779bcd12",
+   "repo": "upshift-protocol/stellar-upshift-vault-contracts",
+   "lengths": [
+    518400,
+    120960
+   ],
+   "notInSource": "no open licence"
+  },
+  {
+   "hash": "a14b7606884d4a493145600c1538052ef7fbd3ab509302c0be54dbeb06c96984",
+   "repo": "curvefi/stableswap-rs",
+   "lengths": [
+    1555200,
+    518400
+   ],
+   "notInSource": "no open licence"
+  },
+  {
+   "hash": "59ccbf5a2ef2abbb6449b73448d5559549b2c20ea3f9d8d665a25d24fdc9bdbf",
+   "repo": "smartcontractkit/chainlink-stellar",
+   "lengths": [
+    3110400
+   ],
+   "notInSource": "no open licence"
+  },
+  {
+   "hash": "2eff6a590f4253b156f452ad6a28d7c7c9ad5cf10463edcf2074625c968640c5",
+   "repo": "zenex-trade/zenex-contracts",
+   "lengths": [
+    17280,
+    2073600,
+    794880,
+    535680
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "a2d0e1be0cbff60eb7f96d5ac28128b97534ea1869ba768bff6fba3625fbfab9",
+   "repo": "smartcontractkit/data-streams-stellar",
+   "lengths": [
+    1555200
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "a007fc159ec8ab050d0b6023219990271d1945cb0ca2645cb35b882e8b6c14b5",
+   "repo": "reflector-network/reflector-contract",
+   "lengths": [
+    518400
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "ce84b965f3fdbf4ff9ea4c28813a7a30d6dd65c69d0d1bc19834d907a5e0d27b",
+   "repo": "VoltaHQ/smart-contract-soroban",
+   "lengths": [
+    120960
+   ],
+   "notInSource": "no open licence"
+  },
+  {
+   "hash": "ca6b85a13e53353912aeee2d4742830fc58076660dde64fdad4a6afbcca9674f",
+   "repo": "Into-The-Block-Corp/StellarVaults",
+   "lengths": [
+    518400
+   ],
+   "notInSource": "no open licence"
+  },
+  {
+   "hash": "2f91a70d1a90673e280644e0489923858d135dab330fb5ef8e32e64029ecabdd",
+   "repo": "Matrixdock-RWA/RWA-Contracts",
+   "lengths": [
+    345600,
+    172800,
+    518400
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "dcdc0b1860799629c7c88804955dd7373cb6febaf069e2ba863e98ebbaa95c27",
+   "repo": "BLNT-Protocol/blnt-backfill-contract",
+   "lengths": [
+    3110400
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "7c3d3591b6227827c21a0fe0da5df402bd55394fa5ed38c0bbace0400a823ddb",
+   "repo": "BLNT-Protocol/blnt-lockup-backfill-contract",
+   "lengths": [
+    3110400
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "6d9ee15677d285d355ffbe11d1d80cf59a62aeba9589248522d396859459af42",
+   "repo": "BLNT-Protocol/blnt-lockup-backfill-contract",
+   "lengths": [
+    3110400
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "0469cfb445bedd87478274f265c8776b32cde1e8840fca4684ffa1dc4d5a750f",
+   "repo": "BLNT-Protocol/blnt-contracts-v3",
+   "lengths": [
+    3110399,
+    1555200,
+    794880
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "cd92789d86a578432d2a2a15380e6979a2a0c27f7904ac5cf41fca5aa85b8443",
+   "repo": "BLNT-Protocol/blnt-backstop-manager-helper",
+   "lengths": [
+    2073600
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "ca34e419a25de410fbba32e9d6f930d9315bd123688efe498d614cfd536c6d84",
+   "repo": "zenex-trade/zenex-contracts",
+   "lengths": [
+    535680,
+    518400
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "86ab873c3640faa0da681de9d2ca7fd5dd41f5ae1f8a8e17c32d58d2fb348ce4",
+   "repo": "rajdeep-singha/sXLM",
+   "lengths": [
+    3110400,
+    518400
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "f9be3fac69ce0ef55331c111c213ff7178ed98e3f57dc88e81b188376553cb75",
+   "repo": "stellar-registry/contracts",
+   "lengths": [
+    120960
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "c725485aa6baf94d4cb64975d67d242e5069376d2e2a5b04c1651ad8706f56ba",
+   "repo": "Templar-Protocol/contracts",
+   "lengths": [
+    3110400,
+    518400
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "0e1d36894303d89a38e2acc9c82986593405b23ea84948a08c3932c5fa1242e5",
+   "repo": "AdamBuzzard/mux204",
+   "lengths": [
+    1036800
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "c1f4502a757e25c611f5a159bc1ab0eef64085adac6c68123dca66e87faffbc2",
+   "repo": "blend-capital/blend-contracts-v2",
+   "lengths": [
+    2073600,
+    794880,
+    535680
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "4fa7d99dee6fe99cad5d07a46ee39e437dc287e53e3ab1f3ccc0aacf7e6cd6c5",
+   "repo": "BLNT-Protocol/blnt-contracts-v3",
+   "lengths": [
+    1572480,
+    794880
+   ],
+   "notInSource": []
+  },
+  {
+   "hash": "afbdd28741b14906948bdb6d95c90393c63b51b7e5b9e09a64196316992c5f5c",
+   "repo": "m0-foundation/stellar-minter-gateway",
+   "lengths": [
+    3110400,
+    518400
+   ],
+   "notInSource": "no open licence"
+  },
+  {
+   "hash": "da45a8cf3d2acc2c7a750c1a7800335c879f1dfa3c8d0ab1924c8a237b3faac8",
+   "repo": "stellar-registry/perch",
+   "lengths": [],
+   "notInSource": []
+  },
+  {
+   "hash": "cbbb1bde44acab147b7e2eece89350ed37fe79f33c4b8938fba89c2583a6b52f",
+   "repo": "lifinance/contracts-stellar",
+   "lengths": [
+    120960,
+    34560,
+    17280
+   ],
+   "notInSource": "no open licence"
+  },
+  {
+   "hash": "c8d8136a17c9bcd0e67643b9f0b11658ab0fa43366a386be537a2ce8f7cc157d",
+   "repo": "KuvarPay/stellar-subscription-contract",
+   "lengths": [
+    3075840
+   ],
+   "notInSource": "no open licence"
+  },
+  {
+   "hash": "d501d20cfea6676b51ff341b408bbe4e406a17e4a21516064d8ea9663994088e",
+   "repo": "zenith-protocols/zenex-util-contracts",
+   "lengths": [
+    518400
+   ],
+   "notInSource": "no open licence"
+  }
+ ]
+}

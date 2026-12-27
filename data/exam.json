@@ -1,0 +1,576 @@
+[
+ {
+  "name": "Boundless profile (reputation and earnings)",
+  "id": "CD3KH4OE7HDHHHUYFX3U4L7NLIILMXAY6HM5FEH2UH6UBOKX4HDNE3PC",
+  "hash": "8a8a1208801c36f5d6e0b90eca4783f3d6789a10b26cf40b062782bfae5731c0",
+  "seen": true,
+  "rules": [
+   {
+    "kind": "clock",
+    "functions": "set_admin, accept_admin",
+    "ledgers": [
+     120960
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/profile/src/admin.rs#L45-L63"
+   },
+   {
+    "kind": "clock",
+    "functions": "propose_events_contract, accept_events_contract",
+    "ledgers": [
+     17280
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/profile/src/admin.rs#L92-L126"
+   },
+   {
+    "kind": "clock",
+    "functions": "propose_events_contract, accept_events_contract",
+    "ledgers": [
+     120960
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/profile/src/admin.rs#L92-L126"
+   },
+   {
+    "kind": "clock",
+    "functions": "propose_upgrade, apply_upgrade",
+    "ledgers": [
+     17280
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/profile/src/admin.rs#L180-L211"
+   },
+   {
+    "kind": "clock",
+    "functions": "propose_upgrade, apply_upgrade",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/profile/src/admin.rs#L180-L211"
+   },
+   {
+    "kind": "storage",
+    "functions": "instance storage, on normal calls",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/profile/src/storage.rs#L11-L21"
+   },
+   {
+    "kind": "storage",
+    "functions": "profile and earnings entries",
+    "ledgers": [
+     1555200
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/profile/src/storage.rs#L14-L27"
+   }
+  ]
+ },
+ {
+  "name": "Boundless events (hackathons, bounties, grants, escrow)",
+  "id": "CCFVEGOQJEM47LRAJU2LHEK4KTL5VYN7AOGZ2HH2GNHAMXTILNMMJGQZ",
+  "hash": "acf70ca019f75ee6bc60f7806254dfb3508fd5a76634c708977e6030870dc654",
+  "rules": [
+   {
+    "kind": "clock",
+    "functions": "set_admin, accept_admin",
+    "ledgers": [
+     120960
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/events/src/admin.rs#L97-L117"
+   },
+   {
+    "kind": "clock",
+    "functions": "propose_release_validator, accept_release_validator",
+    "ledgers": [
+     120960
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/events/src/admin.rs#L170-L193"
+   },
+   {
+    "kind": "clock",
+    "functions": "propose_upgrade, apply_upgrade",
+    "ledgers": [
+     17280
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/events/src/admin.rs#L294-L325"
+   },
+   {
+    "kind": "clock",
+    "functions": "propose_upgrade, apply_upgrade",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/events/src/admin.rs#L294-L325"
+   },
+   {
+    "kind": "clock",
+    "functions": "create_event (only when a manager is given), propose_manager, accept_manager",
+    "ledgers": [
+     17280
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/events/src/event_ops.rs#L185-L245"
+   },
+   {
+    "kind": "storage",
+    "functions": "instance storage",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/events/src/storage.rs#L12-L22"
+   },
+   {
+    "kind": "storage",
+    "functions": "persistent entries (events and the rest)",
+    "ledgers": [
+     1555200
+    ],
+    "source": "https://github.com/boundlessfi/boundless-contract/blob/9ad2c9536237d8b7f761fb5c02b18cde215d934a/contracts/events/src/storage.rs#L15-L28"
+   }
+  ]
+ },
+ {
+  "name": "Perch recovery controller",
+  "id": "CBEPIMF2NVEC2YBGS7VGNA434N75PVGMNOI25ZD2BZSSXOP42AGOHTFT",
+  "hash": "3459ac15c968e28390c1f964a67921e3b17174f649e93bb26094584ab2f50444",
+  "rules": [
+   {
+    "kind": "clock",
+    "functions": "begin_lost_key, begin_compromise, submit_guardian, submit_zk",
+    "setBy": "storage (the account's own config)",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery/src/contract.rs#L317-L378"
+   },
+   {
+    "kind": "clock",
+    "functions": "promotion after enough evidence, rcv_complete",
+    "setBy": "storage (the account's own config)",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery/src/contract.rs#L799-L803"
+   },
+   {
+    "kind": "clock",
+    "functions": "promotion, rcv_complete",
+    "setBy": "storage (the account's own config)",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery/src/contract.rs#L799-L803"
+   },
+   {
+    "kind": "clock",
+    "functions": "submit_guardian, submit_zk used to cancel (cancel_until)",
+    "setBy": "storage (the account's own config)",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery/src/contract.rs#L712-L715"
+   },
+   {
+    "kind": "clock",
+    "functions": "approve_change, submit_zk_change, rcv_sync, rcv_upgrade",
+    "setBy": "caller, capped by storage",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery/src/contract.rs#L420"
+   },
+   {
+    "kind": "clock",
+    "functions": "rcv_sync",
+    "setBy": "the code, without a number",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery/src/contract.rs#L153-L157"
+   },
+   {
+    "kind": "storage",
+    "functions": "config, baseline, nullifiers, attempts",
+    "setBy": "network setting",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery/src/contract.rs#L591-L625"
+   },
+   {
+    "kind": "storage",
+    "functions": "approvals",
+    "setBy": "caller, capped by the network",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery/src/contract.rs#L1238-L1242"
+   },
+   {
+    "kind": "storage",
+    "functions": "attempts that still collect evidence",
+    "setBy": "storage",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery/src/contract.rs#L1269-L1284"
+   }
+  ]
+ },
+ {
+  "name": "Perch smart account",
+  "id": "CBSEACGDXWMBD2KE3AK4TY2JLFKYGQNNYOL2EARD4VEDNJATV4FPIZRA",
+  "hash": "284d940a78f3affbd364c573b6ce8eb63ce074037c93326ff9ee398a1ed6efb6",
+  "rules": [
+   {
+    "kind": "clock",
+    "functions": "schedule_upgrade, execute_upgrade",
+    "ledgers": [
+     120960
+    ],
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-recovery-interface/src/account.rs#L9-L15"
+   },
+   {
+    "kind": "clock",
+    "functions": "rcv_gate, __check_auth",
+    "setBy": "storage (set by the recovery controller)",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-smart-account/src/lib.rs#L775-L794"
+   },
+   {
+    "kind": "clock",
+    "functions": "__check_auth, rule expiry",
+    "setBy": "storage (the account's own rules)",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-smart-account/src/gate.rs#L121-L129"
+   },
+   {
+    "kind": "clock",
+    "functions": "__check_auth, spending cap",
+    "setBy": "storage (the account's own rules)",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-smart-account/src/gate.rs#L99-L129"
+   },
+   {
+    "kind": "storage",
+    "functions": "account entries during signing",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-smart-account/src/auth.rs#L20-L25"
+   },
+   {
+    "kind": "storage",
+    "functions": "renew",
+    "setBy": "network setting",
+    "source": "https://github.com/stellar-registry/perch/blob/d06f36baa686660ea65631aab38d6de6f07d94d8/crates/perch-smart-account/src/lib.rs#L973-L990"
+   }
+  ]
+ },
+ {
+  "name": "OpenZeppelin spending limit policy (the copy used by smart-account-kit)",
+  "id": "CBCGTERZ6W2M6SMKVKQDTNKWFQXEPXEQO6ZCEKNZHT3QMA4X7Z2IYUS4",
+  "hash": "e41b563c4454f5a6742acfa6d44e1ece96d443bb5f40efddd6ed05180210219a",
+  "rules": [
+   {
+    "kind": "clock",
+    "functions": "enforce, cleanup_old_entries",
+    "setBy": "caller at install, then storage",
+    "source": "https://github.com/OpenZeppelin/stellar-contracts/blob/1e513890ecf79833c9d6e7ef38a9358001c0b111/packages/accounts/src/policies/spending_limit.rs#L238-L263"
+   },
+   {
+    "kind": "storage",
+    "functions": "get_spending_limit_data and enforce",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/OpenZeppelin/stellar-contracts/blob/1e513890ecf79833c9d6e7ef38a9358001c0b111/packages/accounts/src/policies/spending_limit.rs#L152-L189"
+   }
+  ]
+ },
+ {
+  "name": "Moonlight channel-auth",
+  "id": "CCQPBATB3M3KWHLFGBHDYYTQYVWDK5ZAF2KMJJ2ITO7HU4GSS7X3Y6HY",
+  "hash": "9fbb577757daeb34dcfd597ab4b96b0fadfe6a5f5fdb26320bf6fe6d026c9414",
+  "rules": [
+   {
+    "kind": "clock",
+    "functions": "set_admin, accept_admin",
+    "setBy": "caller, with a fixed cap",
+    "source": "https://github.com/Moonlight-Protocol/soroban-core/blob/867c23da1769a2f56e42449ce5d5315ffb5f4cdc/contracts/channel-auth/src/contract.rs#L69"
+   },
+   {
+    "kind": "clock",
+    "functions": "__check_auth, spend signatures",
+    "setBy": "caller (signed by the user)",
+    "source": "https://github.com/Moonlight-Protocol/soroban-core/blob/867c23da1769a2f56e42449ce5d5315ffb5f4cdc/modules/auth/src/core.rs#L126-L131"
+   },
+   {
+    "kind": "clock",
+    "functions": "__check_auth, provider signature",
+    "setBy": "caller (whoever sends the transaction, not signed)",
+    "source": "https://github.com/Moonlight-Protocol/soroban-core/blob/867c23da1769a2f56e42449ce5d5315ffb5f4cdc/modules/auth/src/core.rs#L237-L242"
+   },
+   {
+    "kind": "storage",
+    "functions": "constructor and __check_auth, instance storage",
+    "ledgers": [
+     120960
+    ],
+    "source": "https://github.com/Moonlight-Protocol/soroban-core/blob/867c23da1769a2f56e42449ce5d5315ffb5f4cdc/contracts/channel-auth/src/contract.rs#L62-L74"
+   },
+   {
+    "kind": "storage",
+    "functions": "set_admin, pending offer",
+    "setBy": "caller",
+    "source": "https://github.com/Moonlight-Protocol/soroban-core/blob/867c23da1769a2f56e42449ce5d5315ffb5f4cdc/contracts/channel-auth/src/contract.rs#L104-L111"
+   }
+  ]
+ },
+ {
+  "name": "ACTA did-stellar-registry",
+  "id": "CD6LSWW5ZSXOO5WAIHKQLQ262TW7BPI37PNEVMMA273BAPC65NN2AYXQ",
+  "hash": "6835c23806075288284c89e133b271a3ac9c61977fbe49121f92c5431f29a0e7",
+  "rules": [
+   {
+    "kind": "storage",
+    "functions": "DID records",
+    "ledgers": [
+     3110400
+    ],
+    "source": "https://github.com/ACTA-Team/contracts-acta/blob/7be51bbe468143433bd04b3a2b5e083ba16adedf/contracts/did-stellar-registry/src/storage.rs#L17-L19"
+   },
+   {
+    "kind": "storage",
+    "functions": "instance storage",
+    "ledgers": [
+     1555200
+    ],
+    "source": "https://github.com/ACTA-Team/contracts-acta/blob/7be51bbe468143433bd04b3a2b5e083ba16adedf/contracts/did-stellar-registry/src/storage.rs#L22-L24"
+   },
+   {
+    "kind": "storage",
+    "functions": "propose_admin, accept_admin",
+    "ledgers": [
+     172800
+    ],
+    "source": "https://github.com/ACTA-Team/contracts-acta/blob/7be51bbe468143433bd04b3a2b5e083ba16adedf/contracts/did-stellar-registry/src/storage.rs#L26-L29"
+   }
+  ]
+ },
+ {
+  "name": "Tinkazo raffle",
+  "id": "CANQLUVTYYZWHT2L75VDW27CWU2LKWB6EBK2AHSMHGIDRC5XSF2EVL3K",
+  "hash": "555c5a3810e284f4ae5c8b973ea9f1ed4dbda96bce4507865875acd1b6aa03c3",
+  "rules": [
+   {
+    "kind": "storage",
+    "functions": "seal, draw, extend: raffle and draw entries",
+    "ledgers": [
+     2073600
+    ],
+    "source": "https://github.com/nema1502/tinkazo/blob/641e08357d895668f161f3123f1d82ab1e6271e6/contracts/raffle/src/lib.rs#L67-L68"
+   },
+   {
+    "kind": "storage",
+    "functions": "extend: instance storage",
+    "ledgers": [
+     2073600
+    ],
+    "source": "https://github.com/nema1502/tinkazo/blob/641e08357d895668f161f3123f1d82ab1e6271e6/contracts/raffle/src/lib.rs#L56-L57"
+   }
+  ]
+ },
+ {
+  "name": "Otorga account (milestone deals)",
+  "id": "CANPRIEEXKI2MZPII6Q75ILC6ZSSQGR5STSAX673N2TWIH527HNMAKZJ",
+  "hash": "73cf1f5d90a4a773cc1e1cb8b20f329a1edadc1e082db4d2616263aa56db29be",
+  "rules": [
+   {
+    "kind": "storage",
+    "functions": "submit, approve, dispute, fire and the other writes: milestone records",
+    "ledgers": [
+     2073600
+    ],
+    "source": "https://github.com/RaYYeR220/otorga/blob/defd97885cee64be57edef064852d7367906ad25/contracts/otorga-account/src/lib.rs#L89-L93"
+   },
+   {
+    "kind": "storage",
+    "functions": "constructor and the same writes: instance storage",
+    "ledgers": [
+     2073600
+    ],
+    "source": "https://github.com/RaYYeR220/otorga/blob/defd97885cee64be57edef064852d7367906ad25/contracts/otorga-account/src/lib.rs#L95-L97"
+   },
+   {
+    "kind": "storage",
+    "functions": "payout to a client that failed",
+    "ledgers": [
+     2073600
+    ],
+    "source": "https://github.com/RaYYeR220/otorga/blob/defd97885cee64be57edef064852d7367906ad25/contracts/otorga-account/src/local.rs#L53-L56"
+   }
+  ]
+ },
+ {
+  "name": "Marketplace escrow (jamin-escrow-contract)",
+  "id": "CAASQ5JGHA6P34W3BEJXJVBANIUEXQ5BKFMAGMP7OXWMYWW7XBRGEHYH",
+  "hash": "205c2ed7c3f3bf56d365d2f25313c4d0579c39cf61420c6f292d6122f142f935",
+  "rules": [
+   {
+    "kind": "clock",
+    "functions": "create_escrow",
+    "setBy": "caller",
+    "source": "https://github.com/imjohn102/marketplace-escrow/blob/d696e30/contracts/escrow/src/lib.rs#L135-L137"
+   },
+   {
+    "kind": "clock",
+    "functions": "refund",
+    "setBy": "storage (set by the caller at create_escrow)",
+    "source": "https://github.com/imjohn102/marketplace-escrow/blob/d696e30/contracts/escrow/src/lib.rs#L209-L211"
+   },
+   {
+    "kind": "storage",
+    "functions": "initialize, set_admin: instance storage",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/imjohn102/marketplace-escrow/blob/d696e30/contracts/escrow/src/lib.rs#L5-L6"
+   },
+   {
+    "kind": "storage",
+    "functions": "create_escrow and every change of an escrow",
+    "ledgers": [
+     1555200
+    ],
+    "source": "https://github.com/imjohn102/marketplace-escrow/blob/d696e30/contracts/escrow/src/lib.rs#L7-L8"
+   }
+  ]
+ },
+ {
+  "name": "8004 identity registry (Trion Labs)",
+  "id": "CBGPDCJIHQ32G42BE7F2CIT3YW6XRN5ED6GQJHCRZSNAYH6TGMCL6X35",
+  "hash": "f25af88f3e26f603a6569b2554b3f85ccc8af9a88f3b904fba873637c64eb2ab",
+  "rules": [
+   {
+    "kind": "clock",
+    "functions": "propose_upgrade, execute_upgrade",
+    "ledgers": [
+     51840
+    ],
+    "source": "https://github.com/trionlabs/stellar-8004/blob/4ed864e818dd1c76b9c8358d13941bd2fda874f6/contracts/identity-registry/src/storage.rs#L32"
+   },
+   {
+    "kind": "clock",
+    "functions": "transfer_ownership, accept_ownership (library)",
+    "setBy": "caller, capped by the network maximum",
+    "source": "https://github.com/OpenZeppelin/stellar-contracts/blob/9dd85c3094321353e112a5be0e15ff44804da236/packages/access/src/role_transfer/storage.rs#L66-L76"
+   },
+   {
+    "kind": "approval",
+    "functions": "approve, get_approved, transfer_from (library)",
+    "setBy": "caller, capped by the network maximum",
+    "source": "https://github.com/OpenZeppelin/stellar-contracts/blob/9dd85c3094321353e112a5be0e15ff44804da236/packages/tokens/src/non_fungible/storage.rs#L481-L493"
+   },
+   {
+    "kind": "approval",
+    "functions": "approve_for_all, is_approved_for_all (library)",
+    "setBy": "caller",
+    "source": "https://github.com/OpenZeppelin/stellar-contracts/blob/9dd85c3094321353e112a5be0e15ff44804da236/packages/tokens/src/non_fungible/storage.rs#L360-L388"
+   },
+   {
+    "kind": "storage",
+    "functions": "agent data (uri, wallet, metadata) on every write and read, and extend_ttl",
+    "ledgers": [
+     1036800
+    ],
+    "source": "https://github.com/trionlabs/stellar-8004/blob/4ed864e818dd1c76b9c8358d13941bd2fda874f6/contracts/identity-registry/src/storage.rs#L17-L18"
+   },
+   {
+    "kind": "storage",
+    "functions": "owner and balance entries",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/trionlabs/stellar-8004/blob/4ed864e818dd1c76b9c8358d13941bd2fda874f6/contracts/identity-registry/src/storage.rs#L98-L112"
+   },
+   {
+    "kind": "storage",
+    "functions": "approval entries and the pending owner (library)",
+    "setBy": "caller",
+    "source": "https://github.com/OpenZeppelin/stellar-contracts/blob/9dd85c3094321353e112a5be0e15ff44804da236/packages/tokens/src/non_fungible/storage.rs#L491-L493"
+   }
+  ]
+ },
+ {
+  "name": "AgentSmith upto settlement kernel (57blocks)",
+  "id": "CCV4RALFBEE2QLKPK6H5ZX24CYMKIFN3723J5J4TMDEFWAFLELGYODNI",
+  "hash": "ba832b45c0ac604f3aabca40203099556235da24c45e76fdb3bb56dc239de916",
+  "rules": [
+   {
+    "kind": "clock",
+    "functions": "settle",
+    "setBy": "caller (signed by the payer)",
+    "source": "https://github.com/57blocks/agentsmith-contracts/blob/dccd19cd5e96b8710127101b7fadc5eb134e33d3/upto-settlement-kernel/src/lib.rs#L67-L69"
+   },
+   {
+    "kind": "clock",
+    "functions": "settle",
+    "setBy": "caller (signed by the payer)",
+    "source": "https://github.com/57blocks/agentsmith-contracts/blob/dccd19cd5e96b8710127101b7fadc5eb134e33d3/upto-settlement-kernel/src/lib.rs#L70-L72"
+   },
+   {
+    "kind": "approval",
+    "functions": "settle, call to the token's approve",
+    "setBy": "caller (signed by the payer)",
+    "source": "https://github.com/57blocks/agentsmith-contracts/blob/dccd19cd5e96b8710127101b7fadc5eb134e33d3/upto-settlement-kernel/src/lib.rs#L106-L111"
+   }
+  ]
+ },
+ {
+  "name": "HITZ gravity token",
+  "id": "CBAPZAZNNB4X3VPXV2LYA5RMV7XHXIVREES2GG7R5GUXDZ4R4CKOY4EU",
+  "hash": "af53185dfc0e73a4502425d30cea74487ee4bf4d23fcabd32c5f1013626c5d2d",
+  "rules": [
+   {
+    "kind": "approval",
+    "functions": "approve",
+    "setBy": "caller",
+    "source": "https://github.com/skyhitz/hitz-gravity/blob/2807ed1fecc6f3e58f09d30db34f10931246395f/contracts/gravity-token/src/lib.rs#L896-L916"
+   },
+   {
+    "kind": "approval",
+    "functions": "allowance, transfer_from, burn_from (read_allowance)",
+    "setBy": "storage (set by the caller at approve)",
+    "source": "https://github.com/skyhitz/hitz-gravity/blob/2807ed1fecc6f3e58f09d30db34f10931246395f/contracts/gravity-token/src/lib.rs#L1585-L1600"
+   },
+   {
+    "kind": "storage",
+    "functions": "instance storage, on almost every write",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/skyhitz/hitz-gravity/blob/2807ed1fecc6f3e58f09d30db34f10931246395f/contracts/gravity-token/src/lib.rs#L12-L13"
+   },
+   {
+    "kind": "storage",
+    "functions": "balances, vault marks, allowances, registrations",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/skyhitz/hitz-gravity/blob/2807ed1fecc6f3e58f09d30db34f10931246395f/contracts/gravity-token/src/lib.rs#L1465-L1469"
+   }
+  ]
+ },
+ {
+  "name": "Juazeiro XLM price oracle",
+  "id": "CC2UF3HA56LN5NO72OSKXQTSCLUBV3CG2ZG6UWJXQQLPLLYOLSTLECRY",
+  "hash": "a1a64544b0a1b42c8706fc6795474026d3bdc7c63b88029b3a3ceba2be3da4e9",
+  "rules": [
+   {
+    "kind": "storage",
+    "functions": "constructor, submit, set_relayer, pause, admin calls, upgrade",
+    "ledgers": [
+     518400
+    ],
+    "source": "https://github.com/kauevictor30/juazeiro/blob/13bd326e9f9da14cc299280f7a7a16f94b4290d8/contracts/oracle/src/lib.rs#L35-L39"
+   }
+  ]
+ },
+ {
+  "name": "Eunomia treasury v4",
+  "id": "CBGM4BKNJ3PM7M32XACGFMMXI3PRZ5FEHZ6ECNOHYYCIXEKNEW2OICWT",
+  "hash": "c11a5c63e610be259cdcf23d276fdf6f3069fdc6069c4d713b52d556f24238ec",
+  "rules": [
+   {
+    "kind": "storage",
+    "functions": "every write: instance storage",
+    "ledgers": [
+     483840
+    ],
+    "source": "https://github.com/eunomia-finance/eunomia/blob/3be33ac8ce780aa6c25629e0b50f23cd34d9d90f/contracts/treasury/src/lib.rs#L138-L147"
+   },
+   {
+    "kind": "storage",
+    "functions": "pay, create_escrow: monthly spending totals",
+    "ledgers": [
+     2056320
+    ],
+    "source": "https://github.com/eunomia-finance/eunomia/blob/3be33ac8ce780aa6c25629e0b50f23cd34d9d90f/contracts/treasury/src/lib.rs#L150-L151"
+   },
+   {
+    "kind": "storage",
+    "functions": "create_escrow",
+    "setBy": "caller (the deadline), turned into ledgers with a fixed 5 seconds",
+    "source": "https://github.com/eunomia-finance/eunomia/blob/3be33ac8ce780aa6c25629e0b50f23cd34d9d90f/contracts/treasury/src/lib.rs#L735-L740"
+   }
+  ]
+ }
+]

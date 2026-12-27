@@ -1,0 +1,49 @@
+{
+  "account": "GDQ5MKUMT5GEDTYU4VMD7H2OZVXE4EVIRV2Y5WFOJWZWBEFJ24WUDOJ5",
+  "clock": "CAHRCAXKLDRUOZMZPMQPVGKZPWVTEP5TXLW4PA6PSJPSTEPJ4MGX35M7",
+  "locks": "CAY55S3TI3RUYY6FUBL53PLP5U3WUFFI4DXM56M246I6CU3GN7T72E2P",
+  "steps": [
+    {
+      "what": "upload ledger_clock",
+      "tx": "dd6bf5f941761160cb7df69bc0dffc2409bdea7ec14e20e03261b230da7e916e",
+      "ledger": 6429260
+    },
+    {
+      "what": "create ledger_clock",
+      "tx": "95042c203ab01fe7cc607a06a819d4fbdee8892b477fee04fbaf8d804144208b",
+      "ledger": 6429261
+    },
+    {
+      "what": "upload example_locks",
+      "tx": "a70c1f0447cd3e7b69b4cf680b5f7ab44b8feaeef37dfdd5210ca4c6f6090a54",
+      "ledger": 6429262
+    },
+    {
+      "what": "create example_locks",
+      "tx": "d20dd43846082e481e03ff810c3bf240f019c8a2368b860b4f9ddd4a648cd4b6",
+      "ledger": 6429263
+    },
+    {
+      "what": "start both 30 day locks",
+      "tx": "74bd5d719c0a7eb5c2430a344775f463f25518bc48be06fe540b963d86f03e89",
+      "ledger": 6429264
+    },
+    {
+      "what": "tick the clock",
+      "tx": "fdcf1805c0c9c25df09aa9196f9ed079b9be1268f6120309739ad6781456c251",
+      "ledger": 6446995
+    },
+    {
+      "what": "tick the clock",
+      "tx": "2949276560c8bd64cee0d76f77daa732758819e30b8251f38588ade000c07630",
+      "ledger": 6472054
+    }
+  ],
+  "reads": {
+    "clock.millis_per_ledger()": 5000,
+    "clock.ledgers_for(1 day)": 17280,
+    "clock.ledgers_for(30 days)": 518398,
+    "locks.open_by_ledger()": false,
+    "locks.open_by_time()": false
+  }
+}

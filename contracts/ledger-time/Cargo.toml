@@ -1,0 +1,14 @@
+[package]
+name = "ledger-time"
+description = "Turn real time into ledgers without assuming how long a ledger takes."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# Contracts on an older SDK can use this crate too. CI runs its tests on 22, 25 and 30.
+[dependencies]
+soroban-sdk = ">=22, <31"
+
+[dev-dependencies]
+soroban-sdk = { version = ">=22, <31", features = ["testutils"] }
