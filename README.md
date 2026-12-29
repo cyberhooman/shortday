@@ -64,7 +64,7 @@ I gave the scanner an exam. For 15 contracts an AI agent wrote down the answers 
 | Rules with the number somewhere else, for example in storage | 24 of 30 functions named |
 | Clock rules reported that are not in the source | 2, both in one contract, fixed after the exam |
 
-Run it with `npm run exam`. The link to every line of source is in [data/exam.json](data/exam.json).
+Run it with `npm run exam`. One of these contracts was upgraded on mainnet after the exam. The command skips it now, so today it prints 22 of 22. The link to every line of source is in [data/exam.json](data/exam.json).
 
 Then a second agent checked 19 more live contracts against their public source. Of 61 rules with the number in the code, the scanner found 55, hinted at 3 and missed 3. It invented none. The three were limits on a setting, and it now hints at one of them. The list, with links to the three, is in [data/second-check.json](data/second-check.json).
 
